@@ -1,6 +1,33 @@
 {
- "derniere_maj": "2026-11-28T07:20:45+01:00",
+ "derniere_maj": "2026-11-29T07:21:42+01:00",
  "evenements": [
+  {
+   "ajoute_le": "2026-11-29",
+   "auteur": "",
+   "axe": "Accès à Bamako (convois escortés)",
+   "bilan": "621 citernes ; 2 882 sur le mois de novembre (chiffres de la DGCC relayés par Bamada)",
+   "categorie": "routes",
+   "confiance": "probable",
+   "date": "2026-11-28",
+   "etat": "escorte",
+   "gravite": 1,
+   "lat": 12.65,
+   "lieu": "Bamako",
+   "lon": -7.99,
+   "nature": "fait",
+   "pays": "Mali",
+   "precision": "exacte",
+   "region": "Bamako",
+   "resume": "Un convoi de 621 citernes de carburant escorté par l'armée est arrivé à Bamako le 28 novembre au matin, sans incident signalé. Il porte à 2 882 le nombre de citernes reçues en novembre en quatre convois (7, 14, 21 et 28 novembre) selon la DGCC, l'approvisionnement de la capitale restant dépendant de ces escortes.",
+   "sources": [
+    {
+     "nom": "Bamada.net",
+     "url": "https://bamada.net/approvisionnement-en-carburant-621-nouvelles-citernes-arrivent-a-bamako-sous-escorte-des-fama"
+    }
+   ],
+   "titre": "Quatrième convoi de novembre : 621 camions-citernes arrivent à Bamako sous escorte des FAMa",
+   "id": "ml-20261128-convoi-621"
+  },
   {
    "ajoute_le": "2026-11-27",
    "auteur": "État islamique (revendication publiée sur Telegram le 27 novembre selon Reuters, non vérifiée)",
@@ -178,6 +205,64 @@
    ],
    "titre": "Frappes des FAMa à Tinzaouatène, Talhandak et Farabougou : 34 combattants tués et un site d'extraction d'or détruit selon l'armée",
    "id": "ml-20261123-tinzaouatene-farabougou-frappes"
+  },
+  {
+   "ajoute_le": "2026-11-29",
+   "auteur": "JNIM (menace diffusée par messages vocaux)",
+   "bilan": "",
+   "categorie": "terrorisme",
+   "confiance": "probable",
+   "date": "2026-11-22",
+   "gravite": 2,
+   "lat": 16.13,
+   "lieu": "Tonka",
+   "lon": -3.27,
+   "nature": "fait",
+   "pays": "Mali",
+   "precision": "approx",
+   "region": "Tombouctou",
+   "resume": "Par des messages vocaux diffusés le 22 novembre en plusieurs langues, le JNIM a donné cinq jours, jusqu'au 27 novembre, aux habitants de Tonka souhaitant partir, avant d'y interdire toute circulation de véhicules et l'accostage des pirogues. La menace vise la présence d'un détachement de l'armée malienne et de l'Africa Corps installé à l'entrée de la ville ; selon des sources locales, l'armée appelle au calme et aucun départ massif n'a été signalé.",
+   "sources": [
+    {
+     "nom": "RFI via Dakaractu",
+     "url": "https://www.dakaractu.com/Mali-les-jihadistes-du-Jnim-lancent-un-ultimatum-aux-habitants-de-Tonka-dans-la-region-de-Tombouctou_a278553.html"
+    },
+    {
+     "nom": "Africtelegraph",
+     "url": "https://africtelegraph.com/blog/tonka-sous-blocus-le-jnim-cible-le-tandem-fama-africa-corps-au-mali/"
+    },
+    {
+     "nom": "Leral",
+     "url": "https://www.leral.net/Mali-le-Jnim-donne-un-ultimatum-aux-habitants-de-Tonka-pres-de-Tombouctou_a412231.html"
+    }
+   ],
+   "titre": "Le JNIM lance un ultimatum aux habitants de Tonka et menace la localité d'un blocus",
+   "id": "ml-20261122-tonka-ultimatum"
+  },
+  {
+   "ajoute_le": "2026-11-29",
+   "auteur": "JNIM (présumé)",
+   "bilan": "1 civil tué, une dizaine de blessés dont 3 graves (témoins et sources locales citées par RFI)",
+   "categorie": "terrorisme",
+   "confiance": "a_confirmer",
+   "date": "2026-11-22",
+   "gravite": 2,
+   "lat": 15.28,
+   "lieu": "Nampala",
+   "lon": -5.55,
+   "nature": "fait",
+   "pays": "Mali",
+   "precision": "exacte",
+   "region": "Ségou",
+   "resume": "En fin d'après-midi du 22 novembre, des tirs ont visé le marché de Nampala, tuant un civil et blessant une dizaine de personnes selon des témoins joints par RFI. Les sources locales attribuent les tirs à des jihadistes, quelques heures après un accrochage à une quarantaine de kilomètres ; l'attaque n'a pas été revendiquée et les circonstances restent à préciser.",
+   "sources": [
+    {
+     "nom": "RFI via PressAfrik",
+     "url": "https://www.pressafrik.com/Mali-attaques-du-Jnim-contre-des-civils-dans-les-regions-de-Segou-et-Mopti_a315068.html"
+    }
+   ],
+   "titre": "Ségou : un civil tué et une dizaine de blessés par des tirs sur le marché de Nampala",
+   "id": "ml-20261122-nampala-marche"
   },
   {
    "ajoute_le": "2026-11-25",
