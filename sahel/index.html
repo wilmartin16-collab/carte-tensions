@@ -186,14 +186,35 @@ tSel.onchange=()=>map.fitBounds(ZONES[+tSel.value][1]); document.getElementById(
 const TILES={
   "Fond simplifié":null,
   "OpenStreetMap":L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:'© <a href="https://www.openstreetmap.org/copyright">contributeurs OpenStreetMap</a>'}),
+  "CARTO clair":L.tileLayer("https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png",{maxZoom:19,subdomains:"abcd",attribution:'© <a href="https://www.openstreetmap.org/copyright">contributeurs OpenStreetMap</a> © <a href="https://carto.com/attributions">CARTO</a>'}),
   "Photos satellite":L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",{maxZoom:18,attribution:'Imagerie © Esri, Maxar, Earthstar Geographics'})
 };
-let tileOn=null;
+// tileOn = fond tuilé effectivement affiché ; le fond simplifié reste visible tant qu'aucune tuile n'est arrivée.
+let tileOn=null, tileReady=false, tileTimer=null;
 const bSel=document.createElement("select"); bSel.setAttribute("aria-label","Fond de carte");
 bSel.innerHTML=Object.keys(TILES).map(k=>`<option>${k}</option>`).join("");
-bSel.onchange=()=>{ if(tileOn) map.removeLayer(tileOn); tileOn=TILES[bSel.value]; if(tileOn) tileOn.addTo(map); applyBase(); };
+function tileFail(name){
+  clearTimeout(tileTimer); if(!tileOn) return;
+  tileOn.off("tileload tileerror"); map.removeLayer(tileOn); tileOn=null; tileReady=false;
+  bSel.value="Fond simplifié"; applyBase();
+  notice("Le fond « "+name+" » n'a pas pu être chargé (serveur indisponible ou bloqué par le réseau, un pare-feu ou un bloqueur de publicité). Retour au fond simplifié.");
+  setTimeout(()=>{ const n=document.getElementById("notice"); if(n.textContent.startsWith("Le fond « ")) notice(""); },7000);
+}
+bSel.onchange=()=>{
+  clearTimeout(tileTimer);
+  if(tileOn){ tileOn.off("tileload tileerror"); map.removeLayer(tileOn); }
+  tileOn=TILES[bSel.value]; tileReady=false;
+  if(tileOn){
+    const name=bSel.value; let ok=0, ko=0;
+    tileOn.on("tileload",()=>{ ok++; if(!tileReady){ tileReady=true; clearTimeout(tileTimer); applyBase(); } });
+    tileOn.on("tileerror",()=>{ ko++; if(!ok && ko>=4) tileFail(name); });
+    tileOn.addTo(map);
+    tileTimer=setTimeout(()=>{ if(!tileReady) tileFail(name); },10000);
+  }
+  applyBase();
+};
 document.getElementById("terr").appendChild(bSel);
-function applyBase(){ if(!BASE.paysFill) return; const vec=!tileOn;
+function applyBase(){ if(!BASE.paysFill) return; const vec=!(tileOn&&tileReady);
   [BASE.paysFill,BASE.lakes,BASE.riv,BASE.roads].forEach(l=>{ if(vec&&!map.hasLayer(l)) l.addTo(map); if(!vec&&map.hasLayer(l)) map.removeLayer(l); });
   if(vec) drawLabels(); else labelLayer.clearLayers(); }
 map.fitBounds(ZONES[0][1]);
@@ -225,7 +246,7 @@ function restyle(){ if(!BASE.riv) return; BASE.riv.setStyle(riverStyle); BASE.ro
 let LIEUX=[]; const labelLayer=L.layerGroup().addTo(map);
 getJSON("data/lieux.json").then(d=>{ LIEUX=d; drawLabels(); }).catch(()=>{});
 function drawLabels(){
-  labelLayer.clearLayers(); if(typeof tileOn!=="undefined"&&tileOn) return;
+  labelLayer.clearLayers(); if(typeof tileOn!=="undefined"&&tileOn&&tileReady) return;
   const z=map.getZoom(), b=map.getBounds().pad(.05), placed=[], size=map.getSize();
   const fits=(x,y,w,h)=>{ if(x<0||y<0||x+w>size.x||y+h>size.y) return false; for(const r of placed){ if(x<r[0]+r[2]+4&&x+w+4>r[0]&&y<r[1]+r[3]+3&&y+h+3>r[1]) return false; } placed.push([x,y,w,h]); return true; };
   const add=(lat,lon,txt,cls,fs,dot)=>{ const pt=map.latLngToContainerPoint([lat,lon]); const w=txt.length*fs*.58+(dot?10:0), h=fs+3;
