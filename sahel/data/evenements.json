@@ -1,5 +1,5 @@
 {
- "derniere_maj": "2026-11-29T07:21:42+01:00",
+ "derniere_maj": "2026-11-30T07:20:26+01:00",
  "evenements": [
   {
    "ajoute_le": "2026-11-29",
@@ -27,6 +27,35 @@
    ],
    "titre": "Quatrième convoi de novembre : 621 camions-citernes arrivent à Bamako sous escorte des FAMa",
    "id": "ml-20261128-convoi-621"
+  },
+  {
+   "ajoute_le": "2026-11-30",
+   "auteur": "FAMa (opération Dougoukoloko) contre des groupes armés non nommés",
+   "bilan": "Aucun chiffre communiqué par l'armée ; pas de vérification indépendante",
+   "categorie": "terrorisme",
+   "confiance": "officiel",
+   "date": "2026-11-27",
+   "gravite": 2,
+   "lat": 11.2,
+   "lieu": "Sud-est de Koumantou",
+   "lon": -6.6,
+   "nature": "fait",
+   "pays": "Mali",
+   "precision": "approx",
+   "region": "Bougouni",
+   "resume": "Selon un communiqué de l'état-major daté du 28 novembre, l'armée a frappé le 27 novembre un important regroupement de combattants avec véhicules et logistique à 34 km au sud-est de Koumantou. Le 28, d'autres frappes ont visé des points de regroupement à 60 km au nord-ouest de Sikasso et une position à Tonka, où « plusieurs terroristes » auraient été neutralisés.",
+   "sources": [
+    {
+     "nom": "La Nouvelle Tribune",
+     "url": "https://lanouvelletribune.info/2026/11/mali-larmee-frappe-un-rassemblement-de-de-terroristes-pres-de-koumantou/"
+    },
+    {
+     "nom": "Maliexpress",
+     "url": "https://maliexpress.net/fil-de-lactualite-malienne-de-ce-samedi-28-novembre-2026/"
+    }
+   ],
+   "titre": "L'armée malienne annonce des frappes près de Koumantou, au nord-ouest de Sikasso et à Tonka",
+   "id": "ml-20261127-koumantou-sikasso-tonka-frappes"
   },
   {
    "ajoute_le": "2026-11-27",
@@ -93,6 +122,56 @@
    ],
    "titre": "Kayes : l'armée malienne annonce une offensive héliportée près de Ségala et des frappes vers Inafarak et Dandougou",
    "id": "ml-20261125-kayes-torossi-frappes"
+  },
+  {
+   "ajoute_le": "2026-11-30",
+   "auteur": "Groupe armé jihadiste (présumé, non revendiqué à ce stade)",
+   "bilan": "Environ 20 soldats et VDP tués selon une source sécuritaire citée par RFI ; aucun bilan officiel",
+   "categorie": "terrorisme",
+   "confiance": "a_confirmer",
+   "date": "2026-11-25",
+   "gravite": 3,
+   "lat": 11.2,
+   "lieu": "Soudougui",
+   "lon": 0.3,
+   "nature": "fait",
+   "pays": "Burkina Faso",
+   "precision": "approx",
+   "region": "Centre-Est (Koulpélogo)",
+   "resume": "Un groupe armé a attaqué le 25 novembre la base militaire de Soudougui, dans l'est du pays près du Togo ; le site aurait été détruit et des armes emportées. Aucune communication officielle n'a suivi. L'attaque s'inscrit dans une série d'assauts contre des positions de l'armée et des VDP au cours de la même semaine (Bourzanga, Tchougora, Koumbega).",
+   "sources": [
+    {
+     "nom": "RFI via PressAfrik",
+     "url": "https://www.pressafrik.com/Burkina-Faso-plusieurs-positions-de-l-armee-et-des-VDP-attaquees-en-une-semaine_a315242.html"
+    }
+   ],
+   "titre": "Burkina Faso : une base militaire détruite à Soudougui, près de la frontière togolaise",
+   "id": "bf-20261125-soudougui-base"
+  },
+  {
+   "ajoute_le": "2026-11-30",
+   "auteur": "Groupe armé jihadiste (présumé)",
+   "bilan": "Des soldats et VDP tués (nombre non précisé, RFI) ; pas de bilan officiel",
+   "categorie": "terrorisme",
+   "confiance": "a_confirmer",
+   "date": "2026-11-25",
+   "gravite": 2,
+   "lat": 13.68,
+   "lieu": "Bourzanga",
+   "lon": -1.55,
+   "nature": "fait",
+   "pays": "Burkina Faso",
+   "precision": "exacte",
+   "region": "Centre-Nord (Bam)",
+   "resume": "Dans la nuit du 24 au 25 novembre, un poste de volontaires pour la défense de la patrie a été attaqué à Bourzanga, dans la province du Bam. Des soldats et des VDP ont été tués et des armes emportées, selon RFI, sans communication officielle.",
+   "sources": [
+    {
+     "nom": "RFI via PressAfrik",
+     "url": "https://www.pressafrik.com/Burkina-Faso-plusieurs-positions-de-l-armee-et-des-VDP-attaquees-en-une-semaine_a315242.html"
+    }
+   ],
+   "titre": "Burkina Faso : un poste de VDP attaqué à Bourzanga dans la nuit du 24 au 25 novembre",
+   "id": "bf-20261125-bourzanga-vdp"
   },
   {
    "ajoute_le": "2026-11-25",
