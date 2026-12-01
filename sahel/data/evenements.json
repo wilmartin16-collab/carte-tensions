@@ -1,6 +1,64 @@
 {
- "derniere_maj": "2026-11-30T07:20:26+01:00",
+ "derniere_maj": "2026-12-01T07:27:11+01:00",
  "evenements": [
+  {
+   "ajoute_le": "2026-12-01",
+   "auteur": "Assaillants non identifiés (présumés jihadistes)",
+   "bilan": "Aucune perte côté forces de sécurité selon Mali24 ; au moins un assaillant présumé touché (traces de sang)",
+   "categorie": "terrorisme",
+   "confiance": "probable",
+   "date": "2026-11-29",
+   "gravite": 1,
+   "lat": 12.42,
+   "lieu": "Koutiala (poste de contrôle, route de San)",
+   "lon": -5.45,
+   "nature": "fait",
+   "pays": "Mali",
+   "precision": "approx",
+   "region": "Koutiala",
+   "resume": "Dans la nuit du 29 novembre, des assaillants ont attaqué un poste de contrôle sur l'axe Koutiala–San ; l'armée dit avoir repoussé l'attaque et récupéré des munitions, le gouverneur s'étant rendu sur place le lendemain. Le gouverneur a par ailleurs reconduit le couvre-feu nocturne (minuit–5 h 30) dans la région de Koutiala du 30 novembre au 30 décembre.",
+   "sources": [
+    {
+     "nom": "Mali24",
+     "url": "https://mali24.info/securite-a-koutiala-revers-cuisant-pour-les-assaillants-sur-la-route-de-san-lexecutif-salue-la-bravoure-des-troupes-sur-place/"
+    },
+    {
+     "nom": "Bénin Web TV",
+     "url": "https://beninwebtv.com/mali-koutiala-couvre-feu-prolonge-30-decembre-2026/"
+    }
+   ],
+   "titre": "Koutiala : attaque repoussée contre un poste de contrôle sur la route de San, couvre-feu prolongé",
+   "id": "ml-20261129-koutiala-poste-san"
+  },
+  {
+   "ajoute_le": "2026-12-01",
+   "auteur": "JNIM",
+   "bilan": "Aucun bilan vérifié (RFI) ; l'armée revendique « plusieurs terroristes neutralisés » lors de ses frappes du 28 novembre",
+   "categorie": "terrorisme",
+   "confiance": "probable",
+   "date": "2026-11-28",
+   "gravite": 3,
+   "lat": 16.11,
+   "lieu": "Tonka",
+   "lon": -3.77,
+   "nature": "fait",
+   "pays": "Mali",
+   "precision": "exacte",
+   "region": "Tombouctou",
+   "resume": "À l'expiration de son ultimatum (27 novembre au soir), le JNIM a commencé le week-end des 28-29 novembre à isoler Tonka : abords de la ville minés, pirogues refoulées, champs incendiés et tirs visant le détachement de l'armée et d'Africa Corps. Plusieurs véhicules, dont un car vide, ont sauté sur des engins artisanaux et le marché du 29 novembre n'a pas pu se tenir. L'armée dit avoir mené des frappes aériennes dans la zone le 28 novembre.",
+   "sources": [
+    {
+     "nom": "RFI via Dakaractu",
+     "url": "https://www.dakaractu.com/Mali-les-jihadistes-du-Jnim-amorcent-le-blocus-de-Tonka-pres-de-Tombouctou_a278717.html"
+    },
+    {
+     "nom": "PlanèteAfrique",
+     "url": "https://planeteafrique.com/Actualites/Index.asp?affiche=News_display.asp&ID=18932"
+    }
+   ],
+   "titre": "Tombouctou : le JNIM met en œuvre le blocus de Tonka, accès minés et marché du dimanche annulé",
+   "id": "ml-20261128-tonka-blocus"
+  },
   {
    "ajoute_le": "2026-11-29",
    "auteur": "",
@@ -56,6 +114,31 @@
    ],
    "titre": "L'armée malienne annonce des frappes près de Koumantou, au nord-ouest de Sikasso et à Tonka",
    "id": "ml-20261127-koumantou-sikasso-tonka-frappes"
+  },
+  {
+   "ajoute_le": "2026-12-01",
+   "auteur": "Hommes armés présumés jihadistes",
+   "bilan": "1 civil tué (sources locales citées par Studio Tamani)",
+   "categorie": "terrorisme",
+   "confiance": "probable",
+   "date": "2026-11-27",
+   "gravite": 2,
+   "lat": 13.55,
+   "lieu": "Cercle de Banamba (Touba, Madina-Sacko, Duguwolowila)",
+   "lon": -7.45,
+   "nature": "fait",
+   "pays": "Mali",
+   "precision": "approx",
+   "region": "Koulikoro",
+   "resume": "Entre le 26 et le 27 novembre, plusieurs écoles, dont un lycée public, ont fermé dans les communes de Banamba, Madina-Sacko et Duguwolowila après des menaces d'hommes armés, qui ont ensuite incendié des bureaux et du matériel scolaire. Le 27 novembre, un marabout a été tué à Touba ; selon des sources locales, il aurait refusé de payer une taxe imposée sur sa récolte de mil.",
+   "sources": [
+    {
+     "nom": "Studio Tamani",
+     "url": "https://www.studiotamani.org/210869-banamba-des-ecoles-fermees-et-un-marabout-tue"
+    }
+   ],
+   "titre": "Banamba : écoles fermées sous la menace d'hommes armés et un marabout tué à Touba",
+   "id": "ml-20261127-banamba-ecoles-marabout"
   },
   {
    "ajoute_le": "2026-11-27",
