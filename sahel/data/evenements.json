@@ -1,6 +1,70 @@
 {
- "derniere_maj": "2026-12-01T07:27:11+01:00",
+ "derniere_maj": "2026-12-02T07:21:31+01:00",
  "evenements": [
+  {
+   "ajoute_le": "2026-12-02",
+   "auteur": "",
+   "axe": "Pont de Démoudoula (déviation par le pont de Kiridi), Conakry",
+   "bilan": "",
+   "categorie": "routes",
+   "confiance": "officiel",
+   "date": "2026-12-02",
+   "etat": "travaux",
+   "gravite": 1,
+   "lat": 9.6,
+   "lieu": "Pont de Démoudoula (Conakry)",
+   "lon": -13.63,
+   "nature": "mesure",
+   "pays": "Guinée",
+   "precision": "approx",
+   "region": "Conakry",
+   "resume": "AGEROUTE Guinée a annoncé la fermeture du pont de Démoudoula à partir du 2 décembre, pour toute la durée de sa reconstruction, première phase d'un chantier qui concerne aussi le pont voisin de Kiridi. Pendant cette phase, la circulation est déviée par le pont de Kiridi ; aucune date de réouverture n'a été communiquée.",
+   "sources": [
+    {
+     "nom": "AGP Guinée",
+     "url": "https://agpguinee.com/guinee-infrastructure-le-pont-de-demoudoula-ferme-a-la-circulation-a-partir-du-02-decembre/"
+    },
+    {
+     "nom": "Kaloum Presse",
+     "url": "https://kaloumpresse.com/2026/12/01/le-pont-de-demoudoula-ferme-a-la-circulation-a-partir-du-02-decembre/"
+    }
+   ],
+   "titre": "Conakry : le pont de Démoudoula fermé à la circulation à partir du 2 décembre pour reconstruction",
+   "id": "gn-20261202-conakry-pont-demoudoula"
+  },
+  {
+   "ajoute_le": "2026-12-02",
+   "auteur": "Forces armées maliennes (opération Dougoukoloko) contre des groupes armés non nommés",
+   "bilan": "4 combattants neutralisés et 3 motos détruites à Tédié ; pas de bilan chiffré pour Tessalit et Tonka (état-major général des Armées, non vérifié)",
+   "categorie": "terrorisme",
+   "confiance": "officiel",
+   "date": "2026-11-29",
+   "gravite": 2,
+   "lat": 15,
+   "lieu": "Tédié (cercle de Douentza) ; 60 km au nord-est de Tessalit ; zone de Tonka",
+   "lon": -2.95,
+   "nature": "fait",
+   "pays": "Mali",
+   "precision": "approx",
+   "region": "Douentza / Kidal / Tombouctou",
+   "resume": "Selon un communiqué de l'état-major rendu public le 1er décembre, l'armée a visé le 29 novembre un groupe armé retranché dans un bâtiment désaffecté à Tédié, dans le cercle de Douentza, ainsi que des points de regroupement et des véhicules à une soixantaine de kilomètres au nord-est de Tessalit. Le 30 novembre, un regroupement a été frappé dans la zone de Tonka, soumise au blocus du JNIM, puis poursuivi par air et au sol.",
+   "sources": [
+    {
+     "nom": "Mali 24",
+     "url": "https://mali24.info/operation-dougoukoloko-les-fama-neutralisent-des-combattants-terroristes-a-douentza-tessalit-et-tonka/"
+    },
+    {
+     "nom": "Échos Médias",
+     "url": "https://www.echosmedias.org/lutte-antiterroriste-les-fama-frappent-a-douentza-tessalit-et-tonka-quatre-terroristes-neutralises/"
+    },
+    {
+     "nom": "APA News",
+     "url": "https://fr.apanews.net/news/mali-larmee-annonce-de-nouvelles-operations-antiterroristes-dans-le-centre-et-le-nord/"
+    }
+   ],
+   "titre": "L'armée malienne annonce des frappes à Tédié (Douentza), au nord-est de Tessalit et à Tonka les 29 et 30 novembre",
+   "id": "ml-20261129-tedie-tessalit-tonka-frappes"
+  },
   {
    "ajoute_le": "2026-12-01",
    "auteur": "Assaillants non identifiés (présumés jihadistes)",
@@ -33,7 +97,7 @@
   {
    "ajoute_le": "2026-12-01",
    "auteur": "JNIM",
-   "bilan": "Aucun bilan vérifié (RFI) ; l'armée revendique « plusieurs terroristes neutralisés » lors de ses frappes du 28 novembre",
+   "bilan": "Aucun bilan vérifié (RFI) ; l'armée revendique « plusieurs terroristes neutralisés » lors de frappes les 28 et 30 novembre (non vérifié) ; récoltes et matériel agricole incendiés à Echell le 1er décembre (Studio Tamani)",
    "categorie": "terrorisme",
    "confiance": "probable",
    "date": "2026-11-28",
@@ -45,7 +109,7 @@
    "pays": "Mali",
    "precision": "exacte",
    "region": "Tombouctou",
-   "resume": "À l'expiration de son ultimatum (27 novembre au soir), le JNIM a commencé le week-end des 28-29 novembre à isoler Tonka : abords de la ville minés, pirogues refoulées, champs incendiés et tirs visant le détachement de l'armée et d'Africa Corps. Plusieurs véhicules, dont un car vide, ont sauté sur des engins artisanaux et le marché du 29 novembre n'a pas pu se tenir. L'armée dit avoir mené des frappes aériennes dans la zone le 28 novembre.",
+   "resume": "À l'expiration de son ultimatum (27 novembre au soir), le JNIM a commencé le week-end des 28-29 novembre à isoler Tonka : abords de la ville minés, pirogues refoulées, champs incendiés et tirs visant le détachement de l'armée et d'Africa Corps. Plusieurs véhicules, dont un car vide, ont sauté sur des engins artisanaux et le marché du 29 novembre n'a pas pu se tenir. Le 1er décembre, des hommes armés ont encore incendié des récoltes et du matériel agricole à Echell, dans la commune, tandis que l'armée annonçait des frappes dans la zone les 28 et 30 novembre.",
    "sources": [
     {
      "nom": "RFI via Dakaractu",
@@ -54,6 +118,14 @@
     {
      "nom": "PlanèteAfrique",
      "url": "https://planeteafrique.com/Actualites/Index.asp?affiche=News_display.asp&ID=18932"
+    },
+    {
+     "nom": "Studio Tamani",
+     "url": "https://www.studiotamani.org/210972-les-titres-du-1-decembre-2026"
+    },
+    {
+     "nom": "Sunugal24",
+     "url": "https://www.sunugal24.net/mali-jnim-blocus-tonka/"
     }
    ],
    "titre": "Tombouctou : le JNIM met en œuvre le blocus de Tonka, accès minés et marché du dimanche annulé",
@@ -85,6 +157,31 @@
    ],
    "titre": "Quatrième convoi de novembre : 621 camions-citernes arrivent à Bamako sous escorte des FAMa",
    "id": "ml-20261128-convoi-621"
+  },
+  {
+   "ajoute_le": "2026-12-02",
+   "auteur": "JNIM (revendication non vérifiée)",
+   "bilan": "Plus de 40 militaires russes « tués ou blessés » en deux semaines selon la revendication du JNIM (non vérifiée) ; aucun bilan officiel",
+   "categorie": "terrorisme",
+   "confiance": "a_confirmer",
+   "date": "2026-11-27",
+   "gravite": 2,
+   "lat": 15.2,
+   "lieu": "Maisama (cercle de Nioro du Sahel)",
+   "lon": -9.6,
+   "nature": "fait",
+   "pays": "Mali",
+   "precision": "approx",
+   "region": "Nioro du Sahel",
+   "resume": "Le JNIM affirme avoir visé le matin du 27 novembre une patrouille de l'Africa Corps russe avec deux engins explosifs près de Maisama, dans le cercle de Nioro du Sahel. Dans le même message, le groupe revendique une série d'accrochages sur deux semaines (Léré, Anéfis, Molodo, Nampala, Mourdiah…) et plus de 40 militaires russes tués ou blessés, des chiffres qui n'ont pas été vérifiés de manière indépendante.",
+   "sources": [
+    {
+     "nom": "Militarnyi",
+     "url": "https://militarnyi.com/en/news/jnim-claims-more-than-40-russian-mercenaries-killed-or-wounded-in-mali/"
+    }
+   ],
+   "titre": "Le JNIM revendique deux engins explosifs contre une patrouille russe près de Maisama, cercle de Nioro",
+   "id": "ml-20261127-maisama-engin-africa-corps"
   },
   {
    "ajoute_le": "2026-11-30",
@@ -143,7 +240,7 @@
   {
    "ajoute_le": "2026-11-27",
    "auteur": "État islamique (revendication publiée sur Telegram le 27 novembre selon Reuters, non vérifiée)",
-   "bilan": "13 gardes nationaux tués et 20 blessés (bilan provisoire du ministère nigérien de la Défense) ; « plusieurs » assaillants tués selon le même ministère (non chiffré, non vérifié)",
+   "bilan": "13 gardes nationaux tués et 20 blessés (bilan provisoire du ministère nigérien de la Défense, repris par la Commission africaine des droits de l'homme) ; des estimations locales relayées par la presse dépassent 30 morts (non confirmées) ; « plusieurs » assaillants tués selon le ministère (non chiffré, non vérifié)",
    "categorie": "terrorisme",
    "confiance": "confirme",
    "date": "2026-11-26",
@@ -170,8 +267,8 @@
      "url": "https://www.actuniger.com/societe/niger-13-soldats-tues-dans-une-nouvelle-attaque-terroriste-a-sanam-tillaberi.html"
     },
     {
-     "nom": "Kuwait Times / AFP",
-     "url": "https://kuwaittimes.com/article/54475/world/armed-men-kill-13-national-guard-members-in-western-niger/"
+     "nom": "Heyday News",
+     "url": "https://heyday.news/fr/articles/niger-sanam-death-toll-baroua-civilian-protection-2ba454af"
     }
    ],
    "titre": "Tillabéri : 13 gardes nationaux tués et 20 blessés dans l'attaque de leur position à Sanam",
@@ -180,7 +277,7 @@
   {
    "ajoute_le": "2026-11-28",
    "auteur": "Forces armées maliennes (opération Dougoukoloko) contre des groupes armés non nommés",
-   "bilan": "« Plusieurs » combattants neutralisés, un pick-up détruit, armes et motos saisies (état-major général des Armées, non chiffré, non vérifié)",
+   "bilan": "Plus de 20 combattants neutralisés et 4 véhicules détruits le 25 novembre, puis 19 combattants neutralisés, 3 véhicules et 32 fûts de carburant détruits autour de Dandougou le 26 novembre (état-major général des Armées, non vérifié)",
    "categorie": "terrorisme",
    "confiance": "officiel",
    "date": "2026-11-25",
@@ -201,6 +298,10 @@
     {
      "nom": "The Rio Times",
      "url": "https://www.riotimesonline.com/mali-army-says-it-hit-militants-near-kayes"
+    },
+    {
+     "nom": "Bamada.net",
+     "url": "https://bamada.net/operations-dougoukoloko-intensification-des-operations-de-kayes-a-tinzaouatene"
     }
    ],
    "titre": "Kayes : l'armée malienne annonce une offensive héliportée près de Ségala et des frappes vers Inafarak et Dandougou",
