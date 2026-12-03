@@ -1,5 +1,5 @@
 {
- "derniere_maj": "2026-12-02T07:21:31+01:00",
+ "derniere_maj": "2026-12-03T07:21:10+01:00",
  "evenements": [
   {
    "ajoute_le": "2026-12-02",
@@ -31,6 +31,43 @@
    ],
    "titre": "Conakry : le pont de Démoudoula fermé à la circulation à partir du 2 décembre pour reconstruction",
    "id": "gn-20261202-conakry-pont-demoudoula"
+  },
+  {
+   "ajoute_le": "2026-12-03",
+   "auteur": "Forces armées maliennes (opération Dougoukoloko) contre des groupes armés non nommés",
+   "bilan": "Au moins 35 combattants tués selon l'état-major (29 près de Boni le 30 novembre, au moins 6 près d'Arabébé le 1er décembre) ; 21 fusils d'assaut et 2 mitrailleuses saisis ou détruits ; chiffres non vérifiables de source indépendante",
+   "categorie": "terrorisme",
+   "confiance": "officiel",
+   "date": "2026-11-30",
+   "gravite": 3,
+   "lat": 14.75,
+   "lieu": "52 km au sud-est de Boni ; 26 km au nord-est de Sandaré ; Arabébé (zone de Tonka)",
+   "lon": -1.62,
+   "nature": "fait",
+   "pays": "Mali",
+   "precision": "approx",
+   "region": "Douentza / Kayes / Tombouctou",
+   "resume": "Dans un communiqué diffusé le 2 décembre, l'état-major malien affirme avoir frappé entre le 29 novembre et le 1er décembre, dans le cadre de l'opération Dougoukoloko, des regroupements de combattants : le 29 près de Sandaré (sans bilan), le 30 au sud-est de Boni contre deux abris servant de dépôts, et le 1er décembre au sud d'Arabébé, dans la commune de Tonka sous blocus du JNIM. L'armée dit avoir détruit des armes, des munitions, du carburant et des sommes d'argent.",
+   "sources": [
+    {
+     "nom": "Madar (d'après Malijet)",
+     "url": "https://fr.madar.mr/actualites/sahel/mali-army-says-35-fighters-killed-in-strikes-boni-tonka-sandare-20261202"
+    },
+    {
+     "nom": "APA News",
+     "url": "https://fr.apanews.net/security/mali-35-combattants-terroristes-neutralises-lors-doperations-militaires/"
+    },
+    {
+     "nom": "Bamada.net",
+     "url": "https://bamada.net/frappes-contre-des-groupes-armes-au-moins-35-terroristes-neutralises-et-dimportants-equipements-detruits-pres-de-sandare-boni-et-tonka"
+    },
+    {
+     "nom": "AFREEQUE",
+     "url": "https://afreeque.com/fr/news/l-armee-malienne-annonce-35-terroristes-neutralises-lors-de-frappes"
+    }
+   ],
+   "titre": "L'armée malienne annonce au moins 35 combattants tués dans des frappes près de Boni, Sandaré et Tonka",
+   "id": "ml-20261130-boni-sandare-frappes"
   },
   {
    "ajoute_le": "2026-12-02",
@@ -97,7 +134,7 @@
   {
    "ajoute_le": "2026-12-01",
    "auteur": "JNIM",
-   "bilan": "Aucun bilan vérifié (RFI) ; l'armée revendique « plusieurs terroristes neutralisés » lors de frappes les 28 et 30 novembre (non vérifié) ; récoltes et matériel agricole incendiés à Echell le 1er décembre (Studio Tamani)",
+   "bilan": "Aucun bilan vérifié (RFI) ; l'armée revendique « plusieurs terroristes neutralisés » lors de frappes les 28 et 30 novembre, puis au moins 6 combattants tués le 1er décembre au sud d'Arabébé (état-major, non vérifié) ; récoltes et matériel agricole incendiés dans la commune le 1er décembre (Studio Tamani)",
    "categorie": "terrorisme",
    "confiance": "probable",
    "date": "2026-11-28",
