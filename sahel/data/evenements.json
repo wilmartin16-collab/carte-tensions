@@ -1,6 +1,31 @@
 {
- "derniere_maj": "2026-12-03T07:21:10+01:00",
+ "derniere_maj": "2026-12-04T07:21:41+01:00",
  "evenements": [
+  {
+   "ajoute_le": "2026-12-04",
+   "auteur": "",
+   "bilan": "49 manifestants libérés par le tribunal de Siguiri (appel du parquet) ; 37 Maliens interpellés pour orpaillage illégal (parquet général de Kankan)",
+   "categorie": "mines",
+   "confiance": "probable",
+   "date": "2026-12-03",
+   "gravite": 1,
+   "lat": 11.42,
+   "lieu": "Siguiri",
+   "lon": -9.17,
+   "nature": "judiciaire",
+   "pays": "Guinée",
+   "precision": "exacte",
+   "region": "Kankan",
+   "resume": "En mission à Siguiri le 3 décembre, le procureur général près la cour d'appel de Kankan a annoncé faire appel de la remise en liberté de 49 personnes arrêtées après les manifestations de Kintinian, Bouré-Balato et Sétiguiya, qu'il accuse d'avoir attaqué des postes de police et des véhicules des forces de sécurité, accusations non détaillées. Il a aussi annoncé des procès pour 37 ressortissants maliens interpellés pour orpaillage illégal par dragage dans la zone de Mandiana.",
+   "sources": [
+    {
+     "nom": "Mediaguinée",
+     "url": "https://mediaguinee.com/2026/12/siguiri-37-ressortissants-maliens-interpelles-pour-orpaillage-illegal-le-procureur-general-annonce-des-proces-et-conteste-la-liberation-de-49-manifestants"
+    }
+   ],
+   "titre": "Siguiri : le parquet général fait appel de la libération de 49 manifestants des zones aurifères",
+   "id": "gn-20261203-siguiri-parquet-appel"
+  },
   {
    "ajoute_le": "2026-12-02",
    "auteur": "",
@@ -31,6 +56,105 @@
    ],
    "titre": "Conakry : le pont de Démoudoula fermé à la circulation à partir du 2 décembre pour reconstruction",
    "id": "gn-20261202-conakry-pont-demoudoula"
+  },
+  {
+   "ajoute_le": "2026-12-04",
+   "auteur": "Riverains",
+   "axe": "Route Dubréka–Tanènè",
+   "bilan": "",
+   "categorie": "routes",
+   "confiance": "probable",
+   "date": "2026-12-01",
+   "etat": "perturbee",
+   "gravite": 1,
+   "lat": 9.9,
+   "lieu": "Koubia (route Dubréka–Tanènè)",
+   "lon": -13.46,
+   "nature": "fait",
+   "pays": "Guinée",
+   "precision": "approx",
+   "region": "Kindia",
+   "resume": "Le matin du 1er décembre, des habitants de Koubia ont dressé des barricades sur la route Dubréka–Tanènè, en cours de réhabilitation, pour dénoncer la poussière soulevée par le trafic sur les tronçons en chantier. La circulation a été fortement perturbée ; les manifestants réclament un arrosage régulier de la chaussée par les entreprises.",
+   "sources": [
+    {
+     "nom": "Guinée Live",
+     "url": "https://guineelive.com/2026/12/01/dubreka-tanene-des-habitants-barricadent-la-route-pour-denoncer-les-nuisances-liees-aux-travaux/"
+    }
+   ],
+   "titre": "Dubréka : des riverains barricadent la route de Tanènè pour protester contre la poussière des travaux",
+   "trace": [
+    {
+     "lat": 9.79,
+     "lon": -13.52
+    },
+    {
+     "lat": 9.9,
+     "lon": -13.46
+    },
+    {
+     "lat": 10.05,
+     "lon": -13.38
+    }
+   ],
+   "id": "gn-20261201-dubreka-tanene-barricades"
+  },
+  {
+   "ajoute_le": "2026-12-04",
+   "auteur": "JNIM (présumé)",
+   "bilan": "Aucun bilan vérifié (RFI)",
+   "categorie": "terrorisme",
+   "confiance": "probable",
+   "date": "2026-11-30",
+   "gravite": 2,
+   "lat": 15.71,
+   "lieu": "Léré et Sofara",
+   "lon": -4.91,
+   "nature": "fait",
+   "pays": "Mali",
+   "precision": "approx",
+   "region": "Tombouctou / Mopti",
+   "resume": "Dans la soirée du 30 novembre, des camps de l'armée malienne et de ses alliés russes d'Africa Corps ont été visés à Léré et à Sofara par des drones kamikazes et des tirs d'obus, selon plusieurs sources locales citées par RFI. L'armée n'a pas commenté ces attaques.",
+   "sources": [
+    {
+     "nom": "RFI via allAfrica",
+     "url": "https://fr.allafrica.com/stories/202612020242.html"
+    },
+    {
+     "nom": "RFI via Shango Media",
+     "url": "https://www.shango.media/rfi-mali-serie-dattaques-jihadistes-contre-larmee-et-au-domicile-de-youssouf-toloba-chef-militaire-dozo-12105321"
+    }
+   ],
+   "titre": "Drones kamikazes et obus contre les camps de l'armée et d'Africa Corps à Léré et Sofara",
+   "id": "ml-20261130-lere-sofara-drones"
+  },
+  {
+   "ajoute_le": "2026-12-04",
+   "auteur": "JNIM (revendication non vérifiée)",
+   "bilan": "Aucun bilan communiqué (RFI)",
+   "categorie": "terrorisme",
+   "confiance": "a_confirmer",
+   "date": "2026-11-30",
+   "gravite": 2,
+   "lat": 14,
+   "lieu": "Carrefour de Djenné",
+   "lon": -4.4,
+   "nature": "fait",
+   "pays": "Mali",
+   "precision": "approx",
+   "region": "Mopti",
+   "resume": "Le JNIM affirme avoir pris le contrôle, le 30 novembre, du poste de l'armée malienne situé au carrefour de Djenné, sur la RN6, une position déjà visée à plusieurs reprises par le passé. Aucun bilan n'a été communiqué et l'armée ne s'est pas exprimée.",
+   "sources": [
+    {
+     "nom": "RFI via allAfrica",
+     "url": "https://fr.allafrica.com/stories/202612020242.html"
+    },
+    {
+     "nom": "RFI via Shango Media",
+     "url": "https://www.shango.media/rfi-mali-serie-dattaques-jihadistes-contre-larmee-et-au-domicile-de-youssouf-toloba-chef-militaire-dozo-12105321"
+    }
+   ],
+   "titre": "Le JNIM revendique la prise temporaire du poste militaire du carrefour de Djenné",
+   "id": "ml-20261130-carrefour-djenne-poste"
   },
   {
    "ajoute_le": "2026-12-03",
@@ -72,7 +196,7 @@
   {
    "ajoute_le": "2026-12-02",
    "auteur": "Forces armées maliennes (opération Dougoukoloko) contre des groupes armés non nommés",
-   "bilan": "4 combattants neutralisés et 3 motos détruites à Tédié ; pas de bilan chiffré pour Tessalit et Tonka (état-major général des Armées, non vérifié)",
+   "bilan": "4 combattants neutralisés et 3 motos détruites à Tédié ; pas de bilan chiffré pour Tessalit et Tonka (état-major général des Armées, non vérifié) ; selon des sources locales citées par RFI, la frappe sur Tédié a tué des civils (des maçons) et fait trois blessés (non chiffré, non vérifié)",
    "categorie": "terrorisme",
    "confiance": "officiel",
    "date": "2026-11-29",
@@ -87,7 +211,7 @@
    "resume": "Selon un communiqué de l'état-major rendu public le 1er décembre, l'armée a visé le 29 novembre un groupe armé retranché dans un bâtiment désaffecté à Tédié, dans le cercle de Douentza, ainsi que des points de regroupement et des véhicules à une soixantaine de kilomètres au nord-est de Tessalit. Le 30 novembre, un regroupement a été frappé dans la zone de Tonka, soumise au blocus du JNIM, puis poursuivi par air et au sol.",
    "sources": [
     {
-     "nom": "Mali 24",
+     "nom": "Mali24",
      "url": "https://mali24.info/operation-dougoukoloko-les-fama-neutralisent-des-combattants-terroristes-a-douentza-tessalit-et-tonka/"
     },
     {
@@ -95,8 +219,12 @@
      "url": "https://www.echosmedias.org/lutte-antiterroriste-les-fama-frappent-a-douentza-tessalit-et-tonka-quatre-terroristes-neutralises/"
     },
     {
-     "nom": "APA News",
+     "nom": "APA",
      "url": "https://fr.apanews.net/news/mali-larmee-annonce-de-nouvelles-operations-antiterroristes-dans-le-centre-et-le-nord/"
+    },
+    {
+     "nom": "RFI via allAfrica",
+     "url": "https://fr.allafrica.com/stories/202612020242.html"
     }
    ],
    "titre": "L'armée malienne annonce des frappes à Tédié (Douentza), au nord-est de Tessalit et à Tonka les 29 et 30 novembre",
@@ -130,6 +258,35 @@
    ],
    "titre": "Koutiala : attaque repoussée contre un poste de contrôle sur la route de San, couvre-feu prolongé",
    "id": "ml-20261129-koutiala-poste-san"
+  },
+  {
+   "ajoute_le": "2026-12-04",
+   "auteur": "JNIM",
+   "bilan": "Aucune victime selon Dan Na Ambassagou ; vol de bétail et dégâts matériels (sources locales citées par RFI)",
+   "categorie": "terrorisme",
+   "confiance": "probable",
+   "date": "2026-11-29",
+   "gravite": 2,
+   "lat": 14.95,
+   "lieu": "Diambia (cercle de Douentza)",
+   "lon": -2.85,
+   "nature": "fait",
+   "pays": "Mali",
+   "precision": "approx",
+   "region": "Mopti",
+   "resume": "Le 29 novembre, des combattants du JNIM ont pris d'assaut la résidence de Youssouf Toloba, chef militaire de la milice dozo Dan Na Ambassagou, à Diambia près de Douentza. Le mouvement dit n'avoir subi aucune perte humaine mais signale du bétail emporté ; des sources locales évoquent surtout des dégâts matériels. Le même jour, l'armée a mené des frappes sur le village voisin de Tédié.",
+   "sources": [
+    {
+     "nom": "RFI via allAfrica",
+     "url": "https://fr.allafrica.com/stories/202612020242.html"
+    },
+    {
+     "nom": "RFI via Shango Media",
+     "url": "https://www.shango.media/rfi-mali-serie-dattaques-jihadistes-contre-larmee-et-au-domicile-de-youssouf-toloba-chef-militaire-dozo-12105321"
+    }
+   ],
+   "titre": "Douentza : le JNIM attaque à Diambia le domicile de Youssouf Toloba, chef militaire de Dan Na Ambassagou",
+   "id": "ml-20261129-diambia-toloba"
   },
   {
    "ajoute_le": "2026-12-01",
@@ -310,6 +467,39 @@
    ],
    "titre": "Tillabéri : 13 gardes nationaux tués et 20 blessés dans l'attaque de leur position à Sanam",
    "id": "ne-20261126-sanam-garde-nationale"
+  },
+  {
+   "ajoute_le": "2026-12-04",
+   "auteur": "",
+   "bilan": "16 AK-47 et 17 chargeurs saisis (police nationale, gouvernorat de Tahoua)",
+   "categorie": "terrorisme",
+   "confiance": "officiel",
+   "date": "2026-11-26",
+   "gravite": 1,
+   "lat": 13.95,
+   "lieu": "Environs de Bangui (département de Madaoua)",
+   "lon": 5.97,
+   "nature": "mesure",
+   "pays": "Niger",
+   "precision": "approx",
+   "region": "Tahoua",
+   "resume": "Sur renseignement, la police nationale a découvert le 26 novembre une cache de 16 fusils d'assaut AK-47 et 17 chargeurs à une vingtaine de kilomètres de Bangui (Madaoua). Les armes ont été présentées au gouverneur de Tahoua le 1er décembre, qui a salué la collaboration entre forces de sécurité, chefs traditionnels et population contre le trafic d'armes.",
+   "sources": [
+    {
+     "nom": "Studio Kalangou (brèves, 1er décembre)",
+     "url": "https://www.studiokalangou.org/breves"
+    },
+    {
+     "nom": "APA",
+     "url": "https://fr.apanews.net/security/niger-16-fusils-ak-47-saisis-par-la-police-dans-la-region-de-tahoua/"
+    },
+    {
+     "nom": "ANP",
+     "url": "https://anp.ne/tahoua-la-police-nationale-saisit-une-importante-quantite-darmes-a-bangui-madaoua/"
+    }
+   ],
+   "titre": "Tahoua : la police saisit 16 fusils AK-47 près de Bangui, dans le département de Madaoua",
+   "id": "ne-20261126-madaoua-armes"
   },
   {
    "ajoute_le": "2026-11-28",
