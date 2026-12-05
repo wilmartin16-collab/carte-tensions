@@ -1,6 +1,89 @@
 {
- "derniere_maj": "2026-12-04T07:21:41+01:00",
+ "derniere_maj": "2026-12-05T07:27:20+01:00",
  "evenements": [
+  {
+   "ajoute_le": "2026-12-05",
+   "auteur": "JNIM (revendication)",
+   "bilan": "Aucun bilan communiqué ; revendication du JNIM non vérifiée",
+   "categorie": "terrorisme",
+   "confiance": "a_confirmer",
+   "date": "2026-12-04",
+   "gravite": 2,
+   "lat": 16.3,
+   "lieu": "Axe Tonka–Goundam",
+   "lon": -3.7,
+   "nature": "fait",
+   "pays": "Mali",
+   "precision": "approx",
+   "region": "Tombouctou",
+   "resume": "Le JNIM affirme avoir détruit un véhicule de l'armée malienne avec un engin explosif sur l'axe Tonka–Goundam, au lendemain de l'explosion qui a tué huit civils sur la même route. Cette revendication n'a pas été confirmée par l'armée.",
+   "sources": [
+    {
+     "nom": "RFI via PressAfrik",
+     "url": "https://www.pressafrik.com/Mali-a-Tonka-sous-blocus-jihadiste-au-moins-19-civils-tues-par-le-Jnim-et-par-l-armee_a315577.html"
+    }
+   ],
+   "titre": "Le JNIM revendique la destruction d'un véhicule militaire par une explosion entre Tonka et Goundam",
+   "id": "ml-20261204-tonka-goundam-vehicule-militaire"
+  },
+  {
+   "ajoute_le": "2026-12-05",
+   "auteur": "JNIM (présumé, attribué par RFI ; non revendiqué)",
+   "bilan": "8 morts (4 hommes dont le chauffeur, 2 femmes, 2 enfants) selon Studio Tamani ; 8 ou 9 morts selon les sources locales citées par RFI",
+   "categorie": "terrorisme",
+   "confiance": "confirme",
+   "date": "2026-12-03",
+   "gravite": 3,
+   "lat": 16.26,
+   "lieu": "Axe Tonka–Goundam",
+   "lon": -3.72,
+   "nature": "fait",
+   "pays": "Mali",
+   "precision": "approx",
+   "region": "Tombouctou",
+   "resume": "Un véhicule parti de Bamako vers Tombouctou a sauté sur un engin explosif artisanal sur la route Tonka–Goundam, l'une des rares liaisons terrestres encore praticables vers Tombouctou. Plusieurs engins enfouis avaient été découverts les jours précédents autour de Tonka, placée sous blocus par le JNIM depuis le 28 novembre. Les victimes ont été inhumées le soir même à Tombouctou.",
+   "sources": [
+    {
+     "nom": "Studio Tamani",
+     "url": "https://www.studiotamani.org/211139-axe-tonka-goundam-huit-passagers-tues-dans-lexplosion-dun-engin"
+    },
+    {
+     "nom": "RFI via PressAfrik",
+     "url": "https://www.pressafrik.com/Mali-a-Tonka-sous-blocus-jihadiste-au-moins-19-civils-tues-par-le-Jnim-et-par-l-armee_a315577.html"
+    },
+    {
+     "nom": "Madar",
+     "url": "https://fr.madar.mr/actualites/sahel/mali-tonka-goundam-road-explosive-device-eight-passengers-killed-women-children-jnim-blockade-19-civilians-20261205"
+    }
+   ],
+   "titre": "Tombouctou : huit passagers, dont deux femmes et deux enfants, tués par un engin explosif entre Tonka et Goundam",
+   "id": "ml-20261203-tonka-goundam-engin"
+  },
+  {
+   "ajoute_le": "2026-12-05",
+   "auteur": "JNIM (revendication)",
+   "bilan": "Aucun bilan disponible ; revendication du JNIM non vérifiée",
+   "categorie": "terrorisme",
+   "confiance": "a_confirmer",
+   "date": "2026-12-03",
+   "gravite": 2,
+   "lat": 10.78,
+   "lieu": "Kalana (Yanfolila)",
+   "lon": -8.2,
+   "nature": "fait",
+   "pays": "Mali",
+   "precision": "approx",
+   "region": "Sikasso",
+   "resume": "Le JNIM affirme s'être emparé d'un poste de l'armée malienne à Kalana, localité aurifère du sud du pays déjà visée à plusieurs reprises. Aucune confirmation officielle ni bilan indépendant n'a été publié.",
+   "sources": [
+    {
+     "nom": "RFI via PressAfrik",
+     "url": "https://www.pressafrik.com/Mali-a-Tonka-sous-blocus-jihadiste-au-moins-19-civils-tues-par-le-Jnim-et-par-l-armee_a315577.html"
+    }
+   ],
+   "titre": "Le JNIM revendique la prise d'un poste de l'armée à Kalana, près de la frontière guinéenne",
+   "id": "ml-20261203-kalana-poste"
+  },
   {
    "ajoute_le": "2026-12-04",
    "auteur": "",
@@ -25,6 +108,35 @@
    ],
    "titre": "Siguiri : le parquet général fait appel de la libération de 49 manifestants des zones aurifères",
    "id": "gn-20261203-siguiri-parquet-appel"
+  },
+  {
+   "ajoute_le": "2026-12-05",
+   "auteur": "Forces armées maliennes",
+   "bilan": "4 combattants « neutralisés » lors de la première frappe selon l'état-major des FAMa (non vérifié) ; pas de bilan pour la seconde",
+   "categorie": "terrorisme",
+   "confiance": "officiel",
+   "date": "2026-12-02",
+   "gravite": 2,
+   "lat": 14.4,
+   "lieu": "Soungha-Marka et nord-ouest de Niono",
+   "lon": -6.15,
+   "nature": "fait",
+   "pays": "Mali",
+   "precision": "approx",
+   "region": "Ségou",
+   "resume": "Selon l'état-major, une frappe a visé le 2 décembre un véhicule suivi par le renseignement dans la zone de Soungha-Marka, puis des points de regroupement et des dépôts de matériel ont été frappés le 3 décembre à 23 km au nord-ouest de Niono. L'armée présente ces opérations comme la poursuite de l'opération Dougoukoloko.",
+   "sources": [
+    {
+     "nom": "Mali 24 (communiqué de l'état-major)",
+     "url": "https://mali24.info/securite-au-mali-nouvelles-frappes-des-fama-a-soungha-marka-et-pres-de-niono/"
+    },
+    {
+     "nom": "APA",
+     "url": "https://fr.apanews.net/security/mali-les-fama-frappent-des-positions-terroristes-a-soungha-marka-et-niono/"
+    }
+   ],
+   "titre": "L'armée malienne annonce des frappes à Soungha-Marka et au nord-ouest de Niono les 2 et 3 décembre",
+   "id": "ml-20261202-soungha-marka-niono-frappes"
   },
   {
    "ajoute_le": "2026-12-02",
@@ -291,7 +403,7 @@
   {
    "ajoute_le": "2026-12-01",
    "auteur": "JNIM",
-   "bilan": "Aucun bilan vérifié (RFI) ; l'armée revendique « plusieurs terroristes neutralisés » lors de frappes les 28 et 30 novembre, puis au moins 6 combattants tués le 1er décembre au sud d'Arabébé (état-major, non vérifié) ; récoltes et matériel agricole incendiés dans la commune le 1er décembre (Studio Tamani)",
+   "bilan": "Au moins 19 civils tués en une semaine selon RFI (sources locales, non vérifié) : 11 attribués par des villageois à l'armée à Arabébé (8 bergers abattus le 30 novembre, 3 morts et 5 blessés par un drone dans la nuit du 30 novembre au 1er décembre) et 8 dans l'explosion d'un engin du JNIM le 3 décembre ; l'armée revendique au moins 6 « terroristes » tués le 1er décembre au sud d'Arabébé et d'autres lors de frappes les 28 et 30 novembre (non vérifié)",
    "categorie": "terrorisme",
    "confiance": "probable",
    "date": "2026-11-28",
@@ -303,23 +415,23 @@
    "pays": "Mali",
    "precision": "exacte",
    "region": "Tombouctou",
-   "resume": "À l'expiration de son ultimatum (27 novembre au soir), le JNIM a commencé le week-end des 28-29 novembre à isoler Tonka : abords de la ville minés, pirogues refoulées, champs incendiés et tirs visant le détachement de l'armée et d'Africa Corps. Plusieurs véhicules, dont un car vide, ont sauté sur des engins artisanaux et le marché du 29 novembre n'a pas pu se tenir. Le 1er décembre, des hommes armés ont encore incendié des récoltes et du matériel agricole à Echell, dans la commune, tandis que l'armée annonçait des frappes dans la zone les 28 et 30 novembre.",
+   "resume": "À l'expiration de son ultimatum (27 novembre au soir), le JNIM a commencé dès le 28 novembre à isoler Tonka : abords minés, pirogues refoulées, champs et récoltes incendiés, tirs sur le détachement de l'armée et d'Africa Corps, et marché du 29 novembre annulé. Selon des villageois cités par RFI, une patrouille de l'armée a tué huit bergers à Arabébé le 30 novembre, et un tir de drone a fait trois morts et cinq blessés la nuit suivante parmi ceux qui récupéraient les corps ; l'armée affirme de son côté avoir tué des « terroristes » dans ce secteur. Le 3 décembre, un engin explosif a tué huit passagers sur l'axe Tonka–Goundam, portant à au moins 19 le nombre de civils tués en une semaine autour de la ville selon RFI.",
    "sources": [
     {
      "nom": "RFI via Dakaractu",
      "url": "https://www.dakaractu.com/Mali-les-jihadistes-du-Jnim-amorcent-le-blocus-de-Tonka-pres-de-Tombouctou_a278717.html"
     },
     {
-     "nom": "PlanèteAfrique",
-     "url": "https://planeteafrique.com/Actualites/Index.asp?affiche=News_display.asp&ID=18932"
+     "nom": "RFI via PressAfrik (05/12)",
+     "url": "https://www.pressafrik.com/Mali-a-Tonka-sous-blocus-jihadiste-au-moins-19-civils-tues-par-le-Jnim-et-par-l-armee_a315577.html"
     },
     {
      "nom": "Studio Tamani",
      "url": "https://www.studiotamani.org/210972-les-titres-du-1-decembre-2026"
     },
     {
-     "nom": "Sunugal24",
-     "url": "https://www.sunugal24.net/mali-jnim-blocus-tonka/"
+     "nom": "PlanèteAfrique",
+     "url": "https://planeteafrique.com/Actualites/Index.asp?affiche=News_display.asp&ID=18932"
     }
    ],
    "titre": "Tombouctou : le JNIM met en œuvre le blocus de Tonka, accès minés et marché du dimanche annulé",
