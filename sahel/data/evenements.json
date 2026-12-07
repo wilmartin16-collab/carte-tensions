@@ -1,6 +1,31 @@
 {
- "derniere_maj": "2026-12-06T07:25:35+01:00",
+ "derniere_maj": "2026-12-07T07:21:03+01:00",
  "evenements": [
+  {
+   "ajoute_le": "2026-12-07",
+   "auteur": "Forces armées maliennes (FAMa)",
+   "bilan": "Au moins 4 combattants « neutralisés » et une moto détruite à Doukou selon l'armée (non vérifié) ; pas de bilan pour Sofara",
+   "categorie": "terrorisme",
+   "confiance": "officiel",
+   "date": "2026-12-06",
+   "gravite": 1,
+   "lat": 15.93,
+   "lieu": "Doukou (Niafunké) et sud-est de Sofara",
+   "lon": -3.98,
+   "nature": "fait",
+   "pays": "Mali",
+   "precision": "approx",
+   "region": "Tombouctou",
+   "resume": "D'après un communiqué de l'état-major général des armées, une frappe menée le 6 décembre à Doukou, près de Niafunké, a visé des combattants présentés comme terroristes et détruit une moto. Une autre frappe a eu lieu le même jour à environ 38 km au sud-est de Sofara, dans la région de Mopti, sans bilan précisé.",
+   "sources": [
+    {
+     "nom": "La Nouvelle Tribune",
+     "url": "https://lanouvelletribune.info/2026/12/mali-larmee-annonce-au-moins-quatre-terroristes-tues-dans-des-frappes-a-niafunke/"
+    }
+   ],
+   "titre": "L'armée malienne annonce au moins quatre combattants « neutralisés » par une frappe à Doukou, près de Niafunké",
+   "id": "ml-20261206-niafunke-sofara-frappes"
+  },
   {
    "ajoute_le": "2026-12-05",
    "auteur": "JNIM (revendication)",
@@ -83,6 +108,31 @@
    ],
    "titre": "Le JNIM revendique la prise d'un poste de l'armée à Kalana, près de la frontière guinéenne",
    "id": "ml-20261203-kalana-poste"
+  },
+  {
+   "ajoute_le": "2026-12-07",
+   "auteur": "Forces armées maliennes (FAMa)",
+   "bilan": "Aucun bilan communiqué par l'armée (bilan consolidé annoncé)",
+   "categorie": "terrorisme",
+   "confiance": "officiel",
+   "date": "2026-12-03",
+   "gravite": 1,
+   "lat": 15,
+   "lieu": "Ouest de Douentza et sud-est de Sévaré",
+   "lon": -3.48,
+   "nature": "fait",
+   "pays": "Mali",
+   "precision": "approx",
+   "region": "Mopti",
+   "resume": "Selon un communiqué de l'état-major général des armées diffusé le 5 décembre, des frappes ont visé le 3 décembre des regroupements présentés comme terroristes à environ 58 km à l'ouest de Douentza et à une quarantaine de kilomètres au sud-est de Sévaré. L'armée dit poursuivre la surveillance pour établir un bilan.",
+   "sources": [
+    {
+     "nom": "Bamada.net (communiqué EMGA)",
+     "url": "https://bamada.net/les-fama-frappent-des-regroupements-terroristes-a-louest-de-douentza-et-au-sud-est-de-sevare"
+    }
+   ],
+   "titre": "L'armée malienne annonce des frappes à 58 km à l'ouest de Douentza et à 40 km au sud-est de Sévaré",
+   "id": "ml-20261203-douentza-sevare-frappes"
   },
   {
    "ajoute_le": "2026-12-04",
@@ -304,6 +354,59 @@
    ],
    "titre": "L'armée malienne annonce au moins 35 combattants tués dans des frappes près de Boni, Sandaré et Tonka",
    "id": "ml-20261130-boni-sandare-frappes"
+  },
+  {
+   "ajoute_le": "2026-12-07",
+   "auteur": "",
+   "axe": "RN2 Kidira–Bakel",
+   "bilan": "",
+   "categorie": "routes",
+   "confiance": "confirme",
+   "date": "2026-11-29",
+   "etat": "ouverte",
+   "gravite": 1,
+   "lat": 14.68,
+   "lieu": "Kidira – Bakel",
+   "lon": -12.34,
+   "nature": "mesure",
+   "pays": "Sénégal",
+   "precision": "approx",
+   "region": "Tambacounda",
+   "resume": "La route revêtue de 65 km entre Kidira et Bakel, complétée par un contournement de Kidira de 8 km, a été inaugurée fin novembre par le chef de l'État sénégalais. Lors de la même tournée, les travaux d'un parking de gros porteurs de 15 hectares ont été lancés à Kidira, point de passage du corridor Dakar–Bamako vers le Mali.",
+   "sources": [
+    {
+     "nom": "Le Soleil",
+     "url": "https://lesoleil.sn/actualites/desenclavement-le-president-diomaye-faye-inaugure-la-route-kidira-bakel/"
+    },
+    {
+     "nom": "Senego",
+     "url": "https://senego.com/bassirou-diomaye-faye-inaugure-kidira-bakel-et-lance-un-parking-de-700-camions_2031371.html"
+    },
+    {
+     "nom": "allAfrica (Le Soleil)",
+     "url": "https://fr.allafrica.com/stories/202611300306.html"
+    }
+   ],
+   "titre": "Le président Diomaye Faye inaugure la route Kidira–Bakel (73 km) et lance un parking de 700 poids lourds à Kidira",
+   "trace": [
+    {
+     "lat": 14.46,
+     "lon": -12.22
+    },
+    {
+     "lat": 14.62,
+     "lon": -12.28
+    },
+    {
+     "lat": 14.76,
+     "lon": -12.36
+    },
+    {
+     "lat": 14.9,
+     "lon": -12.46
+    }
+   ],
+   "id": "sn-20261129-kidira-bakel-route"
   },
   {
    "ajoute_le": "2026-12-02",
