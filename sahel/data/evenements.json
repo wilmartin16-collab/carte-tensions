@@ -1,5 +1,5 @@
 {
- "derniere_maj": "2026-12-07T07:21:03+01:00",
+ "derniere_maj": "2026-12-08T07:25:39+01:00",
  "evenements": [
   {
    "ajoute_le": "2026-12-07",
@@ -25,6 +25,35 @@
    ],
    "titre": "L'armée malienne annonce au moins quatre combattants « neutralisés » par une frappe à Doukou, près de Niafunké",
    "id": "ml-20261206-niafunke-sofara-frappes"
+  },
+  {
+   "ajoute_le": "2026-12-08",
+   "auteur": "",
+   "bilan": "10 morts et 1 blessé grave selon Studio Tamani (reprenant Bamada.net) ; source du bilan non précisée",
+   "categorie": "terrorisme",
+   "confiance": "probable",
+   "date": "2026-12-05",
+   "gravite": 3,
+   "lat": 14.6,
+   "lieu": "Axe Hôréguindé–Sévaré",
+   "lon": -4.05,
+   "nature": "fait",
+   "pays": "Mali",
+   "precision": "approx",
+   "region": "Mopti",
+   "resume": "Samedi 5 décembre, un camion chargé de gravier qui roulait vers Sévaré a été détruit par l'explosion d'un engin sur l'axe Hôréguindé–Sévaré, près de Mopti. Le chauffeur et plusieurs manœuvres figurent parmi les victimes. La nature exacte de l'engin n'est pas précisée et aucune revendication n'a été signalée.",
+   "sources": [
+    {
+     "nom": "Studio Tamani",
+     "url": "https://www.studiotamani.org/211184-mopti-lexplosion-dun-camion-fait-dix-morts"
+    },
+    {
+     "nom": "AFREEQUE (d'après Bamada.net et Studio Tamani)",
+     "url": "https://afreeque.com/fr/news/une-explosion-de-camion-tue-dix-personnes-pres-de-sevare"
+    }
+   ],
+   "titre": "Mopti : dix morts dans l'explosion d'un engin au passage d'un camion sur l'axe Hôréguindé–Sévaré",
+   "id": "ml-20261205-horeguinde-sevare-camion"
   },
   {
    "ajoute_le": "2026-12-05",
