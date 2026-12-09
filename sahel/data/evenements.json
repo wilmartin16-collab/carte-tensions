@@ -1,6 +1,31 @@
 {
- "derniere_maj": "2026-12-08T07:25:39+01:00",
+ "derniere_maj": "2026-12-09T07:21:37+01:00",
  "evenements": [
+  {
+   "ajoute_le": "2026-12-09",
+   "auteur": "Forces armées burkinabè",
+   "bilan": "Aucun chiffre communiqué ; un instructeur étranger tué selon l'armée (non vérifié)",
+   "categorie": "terrorisme",
+   "confiance": "officiel",
+   "date": "2026-12-07",
+   "gravite": 1,
+   "lat": 12.25,
+   "lieu": "Burkina Faso (plusieurs zones non précisées)",
+   "lon": -1.6,
+   "nature": "fait",
+   "pays": "Burkina Faso",
+   "precision": "pays",
+   "region": "National",
+   "resume": "Le porte-parole des forces armées a affirmé le 7 décembre sur la RTB que des offensives terrestres, des frappes ciblées et des tirs de missiles d'artillerie ont infligé de lourdes pertes aux groupes armés, sans citer de localités ni de chiffres. Il a notamment évoqué une frappe aérienne ayant tué un instructeur étranger pendant une séance d'entraînement.",
+   "sources": [
+    {
+     "nom": "Burkina24 (d'après la RTB)",
+     "url": "https://burkina24.com/2026/12/07/burkina-faso-larmee-neutralise-plusieurs-terroristes-et-recupere-du-materiel/"
+    }
+   ],
+   "titre": "L'armée burkinabè revendique de « lourdes pertes » infligées aux groupes armés, dont un instructeur étranger tué",
+   "id": "bf-20261207-armee-bilan-operations"
+  },
   {
    "ajoute_le": "2026-12-07",
    "auteur": "Forces armées maliennes (FAMa)",
@@ -2095,6 +2120,35 @@
    ],
    "titre": "Quatre villages des communes de Fakala et de Soye vidés de leurs habitants après des attaques attribuées au JNIM",
    "id": "ml-20261105-fakala-soye-villages"
+  },
+  {
+   "ajoute_le": "2026-12-09",
+   "auteur": "Forces armées maliennes (selon HRW, non confirmé par les autorités)",
+   "bilan": "5 civils tués (4 hommes de 55 à 85 ans et un garçon de 16 ans) selon HRW ; aucune réaction officielle",
+   "categorie": "terrorisme",
+   "confiance": "probable",
+   "date": "2026-11-05",
+   "gravite": 3,
+   "lat": 12.95,
+   "lieu": "Daba (hameau peul, cercle de Kati présumé)",
+   "lon": -8.2,
+   "nature": "fait",
+   "pays": "Mali",
+   "precision": "approx",
+   "region": "Koulikoro",
+   "resume": "Dans un rapport publié le 8 décembre, Human Rights Watch affirme que des militaires arrivés à Daba le 5 novembre ont arrêté quatre bergers âgés et un adolescent d'une même famille, dont les corps mutilés ont été retrouvés à environ 3 km du hameau. Des témoins font aussi état de pillages, de maisons incendiées et de vol de bétail, et disent qu'aucun combattant du JNIM n'était présent. Le ministère de la Défense, sollicité le 26 novembre, n'a pas répondu selon HRW.",
+   "sources": [
+    {
+     "nom": "Human Rights Watch",
+     "url": "https://www.hrw.org/fr/news/2026/12/08/mali-des-soldats-ont-tue-et-mutile-des-civils-en-raison-de-leur-appartenance"
+    },
+    {
+     "nom": "allAfrica (HRW)",
+     "url": "https://allafrica.com/stories/202612080015.html"
+    }
+   ],
+   "titre": "HRW accuse des soldats maliens d'avoir tué et mutilé cinq civils peuls à Daba le 5 novembre",
+   "id": "ml-20261105-daba-hrw"
   },
   {
    "ajoute_le": "2026-11-08",
