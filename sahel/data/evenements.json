@@ -1,5 +1,5 @@
 {
- "derniere_maj": "2026-12-09T07:21:37+01:00",
+ "derniere_maj": "2026-12-10T07:21:18+01:00",
  "evenements": [
   {
    "ajoute_le": "2026-12-09",
@@ -408,6 +408,35 @@
    ],
    "titre": "L'armée malienne annonce au moins 35 combattants tués dans des frappes près de Boni, Sandaré et Tonka",
    "id": "ml-20261130-boni-sandare-frappes"
+  },
+  {
+   "ajoute_le": "2026-12-10",
+   "auteur": "Forces armées maliennes (accusation d'habitants, non vérifiée)",
+   "bilan": "11 civils tués et 5 blessés selon des habitants cités par RFI ; l'armée annonce au moins 6 « terroristes » neutralisés, sans victimes civiles",
+   "categorie": "terrorisme",
+   "confiance": "a_confirmer",
+   "date": "2026-11-30",
+   "gravite": 3,
+   "lat": 16.15,
+   "lieu": "Arabébé (secteur de Tonka)",
+   "lon": -3.05,
+   "nature": "fait",
+   "pays": "Mali",
+   "precision": "approx",
+   "region": "Tombouctou",
+   "resume": "Selon des habitants interrogés par RFI, une patrouille partie de Tonka aurait exécuté huit bergers non armés le 30 novembre près d'Arabébé, puis une frappe de drone aurait touché la nuit suivante des proches partis chercher les corps. L'armée dit avoir neutralisé au moins six « terroristes » dans ce secteur le 1er décembre et n'a pas évoqué de victimes civiles ; la plupart des habitants d'Arabébé ont fui.",
+   "sources": [
+    {
+     "nom": "RFI via PressAfrik",
+     "url": "https://www.pressafrik.com/Mali-a-Tonka-sous-blocus-jihadiste-au-moins-19-civils-tues-par-le-Jnim-et-par-l-armee_a315577.html"
+    },
+    {
+     "nom": "AFREEQUE",
+     "url": "https://afreeque.com/fr/news/blocus-de-tonka-au-moins-19-civils-tues-au-mali"
+    }
+   ],
+   "titre": "Tonka : des habitants accusent l'armée d'avoir tué onze civils à Arabébé, dont huit bergers",
+   "id": "ml-20261130-arabebe-civils"
   },
   {
    "ajoute_le": "2026-12-07",
@@ -1516,6 +1545,31 @@
    ],
    "titre": "Des hommes armés imposent une « zakat » sur les récoltes et le bétail dans le cercle de Yorosso",
    "id": "ml-20261113-yorosso-zakat"
+  },
+  {
+   "ajoute_le": "2026-12-10",
+   "auteur": "Hommes armés non identifiés",
+   "bilan": "2 personnes enlevées (Studio Tamani)",
+   "categorie": "terrorisme",
+   "confiance": "probable",
+   "date": "2026-11-13",
+   "gravite": 2,
+   "lat": 11,
+   "lieu": "Dangouè (commune de Gouaniaka, cercle de Yanfolila)",
+   "lon": -8.3,
+   "nature": "fait",
+   "pays": "Mali",
+   "precision": "approx",
+   "region": "Sikasso",
+   "resume": "Deux ressortissants étrangers ont été enlevés vers 21 h par des hommes armés à Dangouè, dans la commune de Gouaniaka (cercle de Yanfolila). Aucun groupe n'a revendiqué l'enlèvement et les victimes n'avaient pas donné de nouvelles à la mi-novembre.",
+   "sources": [
+    {
+     "nom": "Studio Tamani",
+     "url": "https://www.studiotamani.org/210320-yanfolila-deux-ressortissants-etrangers-enleves-a-dangoue"
+    }
+   ],
+   "titre": "Yanfolila : deux ressortissants étrangers enlevés par des hommes armés à Dangouè",
+   "id": "ml-20261113-yanfolila-enlevement"
   },
   {
    "ajoute_le": "2026-11-16",
