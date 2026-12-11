@@ -1,6 +1,35 @@
 {
- "derniere_maj": "2026-12-10T07:21:18+01:00",
+ "derniere_maj": "2026-12-11T07:21:48+01:00",
  "evenements": [
+  {
+   "ajoute_le": "2026-12-11",
+   "auteur": "Présidence de la République de Guinée",
+   "bilan": "",
+   "categorie": "mines",
+   "confiance": "probable",
+   "date": "2026-12-08",
+   "gravite": 1,
+   "lat": 11.42,
+   "lieu": "Siguiri (Haute-Guinée)",
+   "lon": -9.17,
+   "nature": "mesure",
+   "pays": "Guinée",
+   "precision": "approx",
+   "region": "Kankan",
+   "resume": "Le porte-parole de la présidence, le général Amara Camara, a indiqué le 8 décembre que des dispositions étaient en préparation pour que les orpailleurs artisanaux puissent reprendre leur activité, organisés en coopératives et sous réserve de respecter les règles minières et environnementales. L'annonce intervient après la campagne de répression lancée le 2 novembre, notamment à Siguiri, où des heurts avaient fait dix morts le 11 novembre, et après la condamnation de plus de 200 personnes par la Crief.",
+   "sources": [
+    {
+     "nom": "Africa Radio (AFP)",
+     "url": "https://www.africaradio.com/actualite-117791-guinee-la-presidence-annonce-la-reprise-de-l-orpaillage-artisanal-encadre-en-cooperatives"
+    },
+    {
+     "nom": "Guinéenews",
+     "url": "https://guineenews.org/2026/12/08/simandou-orpaillage-illegal-et-surveillance-aerienne-la-presidence-devoile-les-grandes-priorites-strategiques-de-la-guinee/"
+    }
+   ],
+   "titre": "Guinée : la présidence annonce une reprise encadrée de l'orpaillage artisanal, en coopératives",
+   "id": "gn-20261208-orpaillage-reprise"
+  },
   {
    "ajoute_le": "2026-12-09",
    "auteur": "Forces armées burkinabè",
