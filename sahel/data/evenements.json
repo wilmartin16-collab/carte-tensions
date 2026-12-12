@@ -1,6 +1,35 @@
 {
- "derniere_maj": "2026-12-11T07:21:48+01:00",
+ "derniere_maj": "2026-12-12T07:20:40+01:00",
  "evenements": [
+  {
+   "ajoute_le": "2026-12-12",
+   "auteur": "Forces armées maliennes (opération Dougoukoloko)",
+   "bilan": "Au moins 10 combattants « neutralisés » selon l'état-major (6 à Songobia, 4 près d'Inafarak) ; pas de bilan pour Nioro et Abeïbara",
+   "categorie": "terrorisme",
+   "confiance": "officiel",
+   "date": "2026-12-09",
+   "gravite": 2,
+   "lat": 14.95,
+   "lieu": "Forêt à 48 km au sud-est de Nioro du Sahel (aussi Abeïbara, Inafarak, Songobia)",
+   "lon": -9.25,
+   "nature": "fait",
+   "pays": "Mali",
+   "precision": "approx",
+   "region": "Nioro du Sahel",
+   "resume": "Dans un communiqué du 10 décembre, l'état-major malien dit avoir frappé le 9 décembre une base de groupes armés cachée en forêt à 48 km au sud-est de Nioro du Sahel, ainsi qu'un point de regroupement à 110 km au nord-est d'Abeïbara (Kidal). Le 10 décembre, il revendique la destruction d'un dépôt de carburant et d'un pick-up près d'Inafarak, et une frappe sur un groupe à moto à Songobia, au sud-est du village de Diallo. Ces annonces s'inscrivent dans l'opération Dougoukoloko et ne sont pas vérifiées de source indépendante.",
+   "sources": [
+    {
+     "nom": "La Nouvelle Tribune",
+     "url": "https://lanouvelletribune.info/2026/12/mali-les-fama-frappent-une-base-terroriste-cachee-en-foret-a-48-km-de-nioro/"
+    },
+    {
+     "nom": "AFREEQUE",
+     "url": "https://afreeque.com/fr/news/l-armee-malienne-affirme-avoir-frappe-une-base-pres-de-nioro"
+    }
+   ],
+   "titre": "L'armée malienne annonce des frappes près de Nioro, d'Abeïbara et d'Inafarak, dix combattants tués selon elle",
+   "id": "ml-20261209-nioro-abeibara-frappes"
+  },
   {
    "ajoute_le": "2026-12-11",
    "auteur": "Présidence de la République de Guinée",
