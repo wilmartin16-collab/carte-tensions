@@ -1,6 +1,64 @@
 {
- "derniere_maj": "2026-12-12T07:20:40+01:00",
+ "derniere_maj": "2026-12-13T07:24:57+01:00",
  "evenements": [
+  {
+   "ajoute_le": "2026-12-13",
+   "auteur": "Forces armées maliennes (opération Dougoukoloko)",
+   "bilan": "Au moins 30 combattants « neutralisés », 30 motos et 5 véhicules détruits selon l'état-major malien (non vérifié)",
+   "categorie": "terrorisme",
+   "confiance": "officiel",
+   "date": "2026-12-11",
+   "gravite": 2,
+   "lat": 14.35,
+   "lieu": "Secteur est de Kayes",
+   "lon": -11.1,
+   "nature": "fait",
+   "pays": "Mali",
+   "precision": "approx",
+   "region": "Kayes",
+   "resume": "Selon un communiqué de l'état-major daté du 12 décembre, une mission de reconnaissance offensive menée le 11 décembre dans le secteur est de Kayes a visé deux camps d'entraînement, un groupe à moto et des véhicules logistiques. L'armée ne précise pas la localisation exacte et ses chiffres n'ont pas été vérifiés de manière indépendante.",
+   "sources": [
+    {
+     "nom": "Bamada.net",
+     "url": "https://bamada.net/bilan-operationnel-au-moins-30-terroristes-neutralises-lors-dune-reconnaissance-offensive-a-lest-de-kayes"
+    },
+    {
+     "nom": "La Nouvelle Tribune",
+     "url": "https://lanouvelletribune.info/2026/12/mali-de-kidal-a-kayes-larmee-multiplie-les-frappes-en-trois-jours/"
+    }
+   ],
+   "titre": "Kayes : l'armée malienne dit avoir tué au moins 30 combattants et détruit deux camps d'entraînement à l'est de la ville",
+   "id": "ml-20261211-kayes-est-reconnaissance"
+  },
+  {
+   "ajoute_le": "2026-12-13",
+   "auteur": "Forces armées maliennes (opération Dougoukoloko)",
+   "bilan": "Pas de bilan communiqué par l'armée pour ces frappes",
+   "categorie": "terrorisme",
+   "confiance": "officiel",
+   "date": "2026-12-10",
+   "gravite": 1,
+   "lat": 14.15,
+   "lieu": "Sud-ouest de Niono, nord-est de Diabaly, Dandougou, Hérèmakono (aussi nord-est de Kidal et est d'Aguelhok)",
+   "lon": -6.15,
+   "nature": "fait",
+   "pays": "Mali",
+   "precision": "approx",
+   "region": "Ségou",
+   "resume": "L'état-major malien affirme avoir frappé le 9 décembre deux points de regroupement armés à 65 km au nord-est de Kidal et à 48 km à l'est d'Aguelhok. Le 10 décembre, il dit avoir visé des positions à 21 km au sud-ouest de Niono, à 23 km au nord-est de Diabaly, près de Dandougou et au nord de Hérèmakono. Aucun bilan chiffré n'est donné pour ces frappes.",
+   "sources": [
+    {
+     "nom": "La Nouvelle Tribune",
+     "url": "https://lanouvelletribune.info/2026/12/mali-de-kidal-a-kayes-larmee-multiplie-les-frappes-en-trois-jours/"
+    },
+    {
+     "nom": "Bamada.net",
+     "url": "https://bamada.net/bilan-operationnel-au-moins-30-terroristes-neutralises-lors-dune-reconnaissance-offensive-a-lest-de-kayes"
+    }
+   ],
+   "titre": "L'armée malienne annonce des frappes autour de Niono, Diabaly et Dandougou, et dans le nord près de Kidal et d'Aguelhok",
+   "id": "ml-20261210-niono-diabaly-kidal-frappes"
+  },
   {
    "ajoute_le": "2026-12-12",
    "auteur": "Forces armées maliennes (opération Dougoukoloko)",
