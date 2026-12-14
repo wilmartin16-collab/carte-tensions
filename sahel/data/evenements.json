@@ -1,6 +1,35 @@
 {
- "derniere_maj": "2026-12-13T07:24:57+01:00",
+ "derniere_maj": "2026-12-14T08:23:22+01:00",
  "evenements": [
+  {
+   "ajoute_le": "2026-12-14",
+   "auteur": "Forces armées maliennes (FAMa)",
+   "bilan": "Aucun chiffre ; l'armée dit avoir « neutralisé » les occupants de trois pick-up près de Zouéra (communiqué de l'armée, non vérifié)",
+   "categorie": "terrorisme",
+   "confiance": "officiel",
+   "date": "2026-12-12",
+   "gravite": 2,
+   "lat": 16.1,
+   "lieu": "Nord-ouest de Léré, sud-ouest de Kolondiéba et nord-ouest de Zouéra",
+   "lon": -5.35,
+   "nature": "fait",
+   "pays": "Mali",
+   "precision": "approx",
+   "region": "Tombouctou / Sikasso",
+   "resume": "Dans un communiqué du 13 décembre, l'état-major malien dit avoir visé, dans le cadre de l'opération Dougoukoloko, un repaire armé à environ 80 km au nord-ouest de Léré et un point de rassemblement à une cinquantaine de kilomètres au sud-ouest de Kolondiéba. Il affirme aussi avoir détruit un convoi de trois pick-up chargé de matériel au nord-ouest de Zouéra. Aucun bilan chiffré n'est donné ; des missions de reconnaissance doivent évaluer les effets.",
+   "sources": [
+    {
+     "nom": "Bamada.net",
+     "url": "https://bamada.net/operation-dougoukoloko-les-fama-frappent-les-groupes-armes-terroristes-a-lere-kolondieba-et-zouera"
+    },
+    {
+     "nom": "AFREEQUE",
+     "url": "https://afreeque.com/fr/news/l-armee-malienne-revendique-plusieurs-frappes-contre-des-groupes-armes"
+    }
+   ],
+   "titre": "L'armée malienne annonce des frappes près de Léré, de Kolondiéba et de Zouéra les 12 et 13 décembre",
+   "id": "ml-20261212-lere-kolondieba-zouera-frappes"
+  },
   {
    "ajoute_le": "2026-12-13",
    "auteur": "Forces armées maliennes (opération Dougoukoloko)",
