@@ -1,6 +1,88 @@
 {
- "derniere_maj": "2026-12-14T08:23:22+01:00",
+ "derniere_maj": "2026-12-15T07:25:40+01:00",
  "evenements": [
+  {
+   "ajoute_le": "2026-12-15",
+   "auteur": "Forces armées maliennes (opération Dougoukoloko)",
+   "bilan": "5 hommes armés tués et 2 pick-up détruits près de Nampala ; au moins 4 combattants tués dans le secteur de Tonka (armée malienne, non vérifié)",
+   "categorie": "terrorisme",
+   "confiance": "officiel",
+   "date": "2026-12-14",
+   "gravite": 2,
+   "lat": 15.28,
+   "lieu": "Nord-ouest de Nampala",
+   "lon": -5.55,
+   "nature": "fait",
+   "pays": "Mali",
+   "precision": "approx",
+   "region": "Ségou",
+   "resume": "Dans un communiqué diffusé le 14 décembre, l'état-major malien dit avoir frappé une position au nord-ouest de Nampala, détruisant deux pick-up. Il fait aussi état de frappes dans le secteur de Tonka, dont un site présumé de lancement de drones, et d'opérations près de Zantiguila (forêt de Fouya), Doumara et Koala. La date précise de chaque frappe n'est pas indiquée.",
+   "sources": [
+    {
+     "nom": "Afreeque",
+     "url": "https://afreeque.com/fr/news/l-armee-malienne-annonce-cinq-hommes-armes-neutralises-pres-de-nampala"
+    },
+    {
+     "nom": "Afreeque (reprise Bamada.net)",
+     "url": "https://afreeque.com/fr/news/l-armee-malienne-revendique-plusieurs-frappes-contre-des-groupes-armes"
+    }
+   ],
+   "titre": "L'armée malienne annonce cinq combattants tués près de Nampala et des frappes dans le secteur de Tonka",
+   "id": "ml-20261214-nampala-tonka-frappes"
+  },
+  {
+   "ajoute_le": "2026-12-15",
+   "auteur": "",
+   "axe": "Corridor Sénégal–Kéniéba–Bamako",
+   "bilan": "",
+   "categorie": "routes",
+   "confiance": "officiel",
+   "date": "2026-12-13",
+   "etat": "escorte",
+   "gravite": 1,
+   "lat": 12.64,
+   "lieu": "Bamako (arrivée du convoi)",
+   "lon": -8,
+   "nature": "mesure",
+   "pays": "Sénégal / Mali",
+   "precision": "approx",
+   "region": "Bamako",
+   "resume": "Selon des visuels diffusés par la Direction générale du commerce (DGCC), un convoi de camions-citernes venu du Sénégal par l'axe Kéniéba–Bamako est arrivé dans la capitale le 13 décembre, sécurisé par l'armée malienne. Les autorités annoncent d'autres arrivées progressives par ce corridor, sans donner le nombre de camions.",
+   "sources": [
+    {
+     "nom": "Bamada.net",
+     "url": "https://bamada.net/approvisionnement-en-hydrocarbures-au-mali-laxe-senegal-kenieba-bamako-consolide-sous-legide-des-autorites-de-transition-des-fama-et-de-la-dgcc"
+    }
+   ],
+   "titre": "Des camions-citernes arrivés du Sénégal par le corridor de Kéniéba entrent à Bamako sous escorte des FAMa",
+   "trace": [
+    {
+     "lat": 13.77,
+     "lon": -13.67
+    },
+    {
+     "lat": 12.56,
+     "lon": -12.18
+    },
+    {
+     "lat": 12.84,
+     "lon": -11.24
+    },
+    {
+     "lat": 13.04,
+     "lon": -9.49
+    },
+    {
+     "lat": 12.74,
+     "lon": -8.07
+    },
+    {
+     "lat": 12.64,
+     "lon": -8
+    }
+   ],
+   "id": "ml-20261213-convoi-kenieba"
+  },
   {
    "ajoute_le": "2026-12-14",
    "auteur": "Forces armées maliennes (FAMa)",
