@@ -1,6 +1,31 @@
 {
- "derniere_maj": "2026-12-15T07:25:40+01:00",
+ "derniere_maj": "2026-12-16T07:25:19+01:00",
  "evenements": [
+  {
+   "ajoute_le": "2026-12-16",
+   "auteur": "Forces de défense et de sécurité nigériennes",
+   "bilan": "Au moins 8 membres de groupes armés ou complices tués, 49 engins détruits et 36 saisis (CICO, non vérifié)",
+   "categorie": "terrorisme",
+   "confiance": "officiel",
+   "date": "2026-12-15",
+   "gravite": 1,
+   "lat": 17.6,
+   "lieu": "Niger (bilan national)",
+   "lon": 8.08,
+   "nature": "mesure",
+   "pays": "Niger",
+   "precision": "pays",
+   "region": "National",
+   "resume": "Dans son bilan de la première quinzaine de décembre, le Centre interarmées de coordination des opérations juge la situation « globalement maîtrisée ». Il cite l'opération Niya/Borkono (quatre combattants tués, 49 motos et tricycles détruits), des actions près de Tamou, Yatakala, Dan Kassari, Boumba et Koutoumbou, la destruction d'un camp dans la région de Dosso et une opération dans le secteur de Djado.",
+   "sources": [
+    {
+     "nom": "ANP (Agence nigérienne de presse)",
+     "url": "https://anp.ne/la-situation-securitaire-globalement-maitrisee-durant-la-premiere-quinzaine-de-decembre-2026-cico/"
+    }
+   ],
+   "titre": "Niger : le CICO fait état d'au moins huit combattants tués lors d'opérations pendant la première quinzaine de décembre",
+   "id": "ne-20261215-cico-bilan-quinzaine"
+  },
   {
    "ajoute_le": "2026-12-15",
    "auteur": "Forces armées maliennes (opération Dougoukoloko)",
@@ -29,6 +54,39 @@
    ],
    "titre": "L'armée malienne annonce cinq combattants tués près de Nampala et des frappes dans le secteur de Tonka",
    "id": "ml-20261214-nampala-tonka-frappes"
+  },
+  {
+   "ajoute_le": "2026-12-16",
+   "auteur": "État islamique au Sahel (présumé, non revendiqué)",
+   "bilan": "3 à 6 civils tués et plusieurs blessés soignés au centre de santé de référence de Ménaka (sources sécuritaires et civiles locales citées par RFI)",
+   "categorie": "terrorisme",
+   "confiance": "probable",
+   "date": "2026-12-13",
+   "gravite": 2,
+   "lat": 15.7,
+   "lieu": "Axe Ménaka–Tinfadimata (environ 30 km de Ménaka)",
+   "lon": 2.35,
+   "nature": "fait",
+   "pays": "Mali",
+   "precision": "approx",
+   "region": "Ménaka",
+   "resume": "Dans la soirée du 13 décembre, des hommes armés ont attaqué des commerçants qui rentraient de la foire hebdomadaire d'Ikadewan, à une trentaine de kilomètres de Ménaka, et ont emporté marchandises et argent. Des sources locales attribuent l'attaque à l'État islamique au Sahel, qui assimilerait ces commerçants à l'État malien ; des menaces avaient visé les marchands la semaine précédente.",
+   "sources": [
+    {
+     "nom": "RFI via allAfrica",
+     "url": "https://fr.allafrica.com/stories/202612150549.html"
+    },
+    {
+     "nom": "Seneweb (reprise RFI)",
+     "url": "http://www.seneweb.com/fr/news/Afrique/mali-plusieurs-civils-tues-a-menaka-le-groupe-etat-islamique-au-sahel-est-de-plus-en-plus-fort_n_999006574.html"
+    },
+    {
+     "nom": "Afreeque",
+     "url": "https://afreeque.com/fr/news/des-jihadistes-tuent-3-a-6-civils-pres-de-menaka"
+    }
+   ],
+   "titre": "Ménaka : des commerçants revenant de la foire d'Ikadewan tués sur la route de Tinfadimata",
+   "id": "ml-20261213-menaka-commercants"
   },
   {
    "ajoute_le": "2026-12-15",
@@ -111,6 +169,31 @@
    ],
    "titre": "L'armée malienne annonce des frappes près de Léré, de Kolondiéba et de Zouéra les 12 et 13 décembre",
    "id": "ml-20261212-lere-kolondieba-zouera-frappes"
+  },
+  {
+   "ajoute_le": "2026-12-16",
+   "auteur": "Hommes armés non identifiés",
+   "bilan": "1 chauffeur tué ; 18 ressortissants chinois enlevés puis libérés (sources locales citées par Studio Tamani)",
+   "categorie": "mines",
+   "confiance": "probable",
+   "date": "2026-12-12",
+   "gravite": 2,
+   "lat": 11.25,
+   "lieu": "Site d'orpaillage de Béréko (cercle de Yanfolila)",
+   "lon": -8.2,
+   "nature": "fait",
+   "pays": "Mali",
+   "precision": "approx",
+   "region": "Sikasso",
+   "resume": "Le 12 décembre, des hommes armés ont enlevé 18 ressortissants chinois sur un site d'orpaillage traditionnel de Béréko, dans le cercle de Yanfolila ; leur chauffeur a été tué en tentant de fuir. Selon des sources locales, les otages ont été libérés le 13 décembre à Koussan grâce à l'intervention de l'armée malienne.",
+   "sources": [
+    {
+     "nom": "Studio Tamani",
+     "url": "https://www.studiotamani.org/211557-yanfolila-liberation-dorpailleurs-chinois-des-mains-de-leurs-ravisseurs-a-bereko"
+    }
+   ],
+   "titre": "Yanfolila : 18 ressortissants chinois enlevés sur un site d'orpaillage à Béréko, libérés le lendemain",
+   "id": "ml-20261212-bereko-orpailleurs-chinois"
   },
   {
    "ajoute_le": "2026-12-13",
