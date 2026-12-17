@@ -1,5 +1,5 @@
 {
- "derniere_maj": "2026-12-16T07:25:19+01:00",
+ "derniere_maj": "2026-12-17T07:23:22+01:00",
  "evenements": [
   {
    "ajoute_le": "2026-12-16",
@@ -25,6 +25,31 @@
    ],
    "titre": "Niger : le CICO fait état d'au moins huit combattants tués lors d'opérations pendant la première quinzaine de décembre",
    "id": "ne-20261215-cico-bilan-quinzaine"
+  },
+  {
+   "ajoute_le": "2026-12-17",
+   "auteur": "Forces armées maliennes (opération Dougoukoloko)",
+   "bilan": "2 combattants « neutralisés » à Tonka, des combattants non dénombrés près de Sandaré et un pick-up détruit près de Kidal (armée malienne, non vérifié)",
+   "categorie": "terrorisme",
+   "confiance": "officiel",
+   "date": "2026-12-15",
+   "gravite": 2,
+   "lat": 14.85,
+   "lieu": "Nord-est de Sandaré (30 et 50 km), secteur de Tonka, nord-est de Kidal",
+   "lon": -10.05,
+   "nature": "fait",
+   "pays": "Mali",
+   "precision": "approx",
+   "region": "Kayes",
+   "resume": "Selon un communiqué de l'état-major daté du 15 décembre, des frappes ont visé deux points de regroupement situés à 30 et 50 km au nord-est de Sandaré, détruisant des véhicules. L'armée dit aussi avoir poursuivi dans le secteur de Tonka des survivants d'opérations de la veille et détruit un pick-up à 64 km au nord-est de Kidal ; un bilan consolidé est annoncé pour plus tard.",
+   "sources": [
+    {
+     "nom": "Alwihda Info",
+     "url": "https://www.alwihdainfo.com/operation-dougoukoloko-larmee-malienne-intensifie-ses-frappes-et-neutralise-plusieurs-terroristes/"
+    }
+   ],
+   "titre": "L'armée malienne annonce des frappes au nord-est de Sandaré, à Tonka et près de Kidal le 15 décembre",
+   "id": "ml-20261215-tonka-sandare-kidal-frappes"
   },
   {
    "ajoute_le": "2026-12-15",
