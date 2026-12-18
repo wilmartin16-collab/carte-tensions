@@ -1,6 +1,39 @@
 {
- "derniere_maj": "2026-12-17T07:23:22+01:00",
+ "derniere_maj": "2026-12-18T07:35:38+01:00",
  "evenements": [
+  {
+   "ajoute_le": "2026-12-18",
+   "auteur": "Forces armées maliennes (FAMa)",
+   "bilan": "Selon la DIRPA (non vérifié) : plus de 1 500 combattants « neutralisés », 366 frappes aériennes, 8 bases détruites, plus de 130 véhicules et plus de 1 000 motos détruits, 12 drones abattus, 42 otages libérés ; 2 882 camions-citernes escortés vers Bamako en novembre",
+   "categorie": "terrorisme",
+   "confiance": "officiel",
+   "date": "2026-12-17",
+   "gravite": 2,
+   "lat": 17,
+   "lieu": "Mali (bilan national)",
+   "lon": -4,
+   "nature": "mesure",
+   "pays": "Mali",
+   "precision": "pays",
+   "region": "National",
+   "resume": "Lors d'un point de presse, la Direction de l'information et des relations publiques des armées (DIRPA) a présenté le bilan de l'opération « Dougoukoloko » sur six semaines, de Gao et Ménaka jusqu'aux corridors de Kayes et Sikasso. L'armée y met en avant l'escorte des convois de carburant vers Bamako et dément l'existence d'un blocus autour de Tonka ; aucune perte militaire n'est communiquée.",
+   "sources": [
+    {
+     "nom": "Maliweb",
+     "url": "https://www.maliweb.net/armee/mali-366-frappes-aeriennes-1-500-terroristes-neutralises-les-fama-3122804.html"
+    },
+    {
+     "nom": "Afreeque",
+     "url": "https://afreeque.com/fr/news/l-armee-malienne-revendique-plus-de-1-500-terroristes-neutralises"
+    },
+    {
+     "nom": "APA News",
+     "url": "https://fr.apanews.net/security/mali-des-ecarts-persistants-dans-les-prix-du-carburant/"
+    }
+   ],
+   "titre": "L'armée malienne revendique plus de 1 500 combattants « neutralisés » et 366 frappes du 1er novembre au 14 décembre",
+   "id": "ml-20261217-dirpa-bilan-operations"
+  },
   {
    "ajoute_le": "2026-12-16",
    "auteur": "Forces de défense et de sécurité nigériennes",
@@ -198,9 +231,9 @@
   {
    "ajoute_le": "2026-12-16",
    "auteur": "Hommes armés non identifiés",
-   "bilan": "1 chauffeur tué ; 18 ressortissants chinois enlevés puis libérés (sources locales citées par Studio Tamani)",
+   "bilan": "1 chauffeur tué (sources locales citées par Studio Tamani) ; 18 ressortissants chinois enlevés puis libérés ; l'armée dit avoir saisi 2 véhicules et 3 armes (communiqué du 16 décembre)",
    "categorie": "mines",
-   "confiance": "probable",
+   "confiance": "confirme",
    "date": "2026-12-12",
    "gravite": 2,
    "lat": 11.25,
@@ -210,11 +243,19 @@
    "pays": "Mali",
    "precision": "approx",
    "region": "Sikasso",
-   "resume": "Le 12 décembre, des hommes armés ont enlevé 18 ressortissants chinois sur un site d'orpaillage traditionnel de Béréko, dans le cercle de Yanfolila ; leur chauffeur a été tué en tentant de fuir. Selon des sources locales, les otages ont été libérés le 13 décembre à Koussan grâce à l'intervention de l'armée malienne.",
+   "resume": "Des hommes armés ont enlevé 18 ressortissants chinois sur des sites d'orpaillage de Béréko et Zamana, dans le cercle de Yanfolila (le 12 décembre selon des sources locales, le 11 selon l'armée) ; un chauffeur a été tué. Dans un communiqué du 16 décembre, l'armée malienne affirme les avoir libérés le 13 décembre lors d'une « opération spéciale » sans blessé ; une source sécuritaire citée par RFI évoque au contraire le paiement d'une rançon, ce qui n'est pas confirmé.",
    "sources": [
     {
      "nom": "Studio Tamani",
      "url": "https://www.studiotamani.org/211557-yanfolila-liberation-dorpailleurs-chinois-des-mains-de-leurs-ravisseurs-a-bereko"
+    },
+    {
+     "nom": "RFI (via Kiosk News)",
+     "url": "https://kiosknews.app/article/ef4ce5319ddf57f7"
+    },
+    {
+     "nom": "Afreeque",
+     "url": "https://afreeque.com/fr/news/l-armee-malienne-libere-18-chinois-enleves-a-yanfolila"
     }
    ],
    "titre": "Yanfolila : 18 ressortissants chinois enlevés sur un site d'orpaillage à Béréko, libérés le lendemain",
