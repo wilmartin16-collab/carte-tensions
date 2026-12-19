@@ -1,6 +1,64 @@
 {
- "derniere_maj": "2026-12-18T07:35:38+01:00",
+ "derniere_maj": "2026-12-19T07:29:52+01:00",
  "evenements": [
+  {
+   "ajoute_le": "2026-12-19",
+   "auteur": "JNIM (revendication non vérifiée)",
+   "bilan": "Aucun bilan communiqué ; le JNIM n'en donne pas. Des médias régionaux évoquent la destruction d'un Su-24 d'Africa Corps et de deux hélicoptères maliens, information non confirmée",
+   "categorie": "terrorisme",
+   "confiance": "a_confirmer",
+   "date": "2026-12-17",
+   "gravite": 2,
+   "lat": 16.25,
+   "lieu": "Camp Firhoun Ag Al-Ansar (aéroport de Gao)",
+   "lon": 0,
+   "nature": "fait",
+   "pays": "Mali",
+   "precision": "approx",
+   "region": "Gao",
+   "resume": "Dans la nuit du 16 au 17 décembre, des habitants de Gao ont entendu de fortes détonations et des tirs autour du camp militaire qui jouxte l'aéroport, où sont basés l'armée malienne et Africa Corps. Le JNIM a revendiqué des tirs « directs » contre la position russe, apparemment à l'aide de drones et de projectiles. Ni Bamako ni Moscou n'avaient réagi le 18 décembre.",
+   "sources": [
+    {
+     "nom": "Points Chauds",
+     "url": "https://pointschauds.info/mali-le-jnim-revendique-une-attaque-contre-la-base-de-gao-ou-stationne-lafrica-corps-russe/"
+    },
+    {
+     "nom": "Horn Observer",
+     "url": "https://hornobserver.com/articles/3831/Russian-Linked-Military-Base-Attacked-in-Malis-Gao"
+    },
+    {
+     "nom": "Diplomat News Network",
+     "url": "https://diplomat.so/articles/1648/JNIM-Claims-Strike-on-Russian-and-Malian-Forces-in-Gao"
+    }
+   ],
+   "titre": "Gao : le JNIM revendique une attaque nocturne contre le camp où stationnent l'armée malienne et Africa Corps",
+   "id": "ml-20261217-gao-camp-firhoun"
+  },
+  {
+   "ajoute_le": "2026-12-19",
+   "auteur": "Forces armées maliennes (opération Dougoukoloko)",
+   "bilan": "Au moins 7 combattants « neutralisés » selon l'état-major malien (4 près de Dogofri, 3 au nord de Tonka ; non vérifié)",
+   "categorie": "terrorisme",
+   "confiance": "officiel",
+   "date": "2026-12-17",
+   "gravite": 1,
+   "lat": 14.98,
+   "lieu": "Nord-est de Dogofri (aussi nord de Tonka)",
+   "lon": -5.5,
+   "nature": "fait",
+   "pays": "Mali",
+   "precision": "approx",
+   "region": "Ségou",
+   "resume": "L'état-major indique avoir frappé le 17 décembre un camp situé à environ 11 km au nord-est de Dogofri, provoquant une explosion secondaire. Le 18 décembre, un groupe armé repéré sur une colline à 17 km au nord de Tonka a été visé, puis le secteur a été ratissé au sol.",
+   "sources": [
+    {
+     "nom": "AFREEQUE (d'après Bamada.net)",
+     "url": "https://afreeque.com/fr/news/l-armee-malienne-neutralise-sept-hommes-armes-a-dogofri-et-tonka"
+    }
+   ],
+   "titre": "L'armée malienne dit avoir tué sept combattants près de Dogofri et au nord de Tonka",
+   "id": "ml-20261217-dogofri-tonka-frappes"
+  },
   {
    "ajoute_le": "2026-12-18",
    "auteur": "Forces armées maliennes (FAMa)",
@@ -33,6 +91,91 @@
    ],
    "titre": "L'armée malienne revendique plus de 1 500 combattants « neutralisés » et 366 frappes du 1er novembre au 14 décembre",
    "id": "ml-20261217-dirpa-bilan-operations"
+  },
+  {
+   "ajoute_le": "2026-12-19",
+   "auteur": "Hommes armés non identifiés (non revendiqué)",
+   "bilan": "Pas de victime signalée",
+   "categorie": "terrorisme",
+   "confiance": "probable",
+   "date": "2026-12-16",
+   "gravite": 1,
+   "lat": 14.1,
+   "lieu": "Saorané et Kabaya (arrondissement de Tigana, cercle d'Oussoubidiagna)",
+   "lon": -10.5,
+   "nature": "fait",
+   "pays": "Mali",
+   "precision": "approx",
+   "region": "Kayes",
+   "resume": "Le 16 décembre vers 17 heures, des hommes armés ont encerclé le village de Saorané, tiré en l'air et proféré des menaces avant de repartir ; le village voisin de Kabaya a reçu le même avertissement, selon des habitants. Les familles ont passé la nuit en brousse et les écoles des deux villages sont fermées après le départ des enseignants.",
+   "sources": [
+    {
+     "nom": "Studio Tamani",
+     "url": "https://www.studiotamani.org/211710-panique-dans-le-cercle-doussoubidiagna-pres-de-bafoulabe-apres-le-passage-dhommes-armes"
+    },
+    {
+     "nom": "The Rio Times",
+     "url": "https://www.riotimesonline.com/mali-armed-men-threaten-two-villages-bafoulabe-kayes"
+    }
+   ],
+   "titre": "Kayes : des hommes armés encerclent et menacent deux villages du cercle d'Oussoubidiagna, les écoles fermées",
+   "id": "ml-20261216-oussoubidiagna-menaces"
+  },
+  {
+   "ajoute_le": "2026-12-19",
+   "auteur": "Forces armées maliennes (opération Dougoukoloko)",
+   "bilan": "Pas de bilan chiffré communiqué par l'armée",
+   "categorie": "terrorisme",
+   "confiance": "officiel",
+   "date": "2026-12-16",
+   "gravite": 1,
+   "lat": 14.69,
+   "lieu": "Est de Diabaly (aussi nord de Kidal et est d'Anéfis)",
+   "lon": -5.93,
+   "nature": "fait",
+   "pays": "Mali",
+   "precision": "approx",
+   "region": "Ségou",
+   "resume": "Selon un communiqué de l'état-major diffusé le 18 décembre, l'armée a frappé le 16 décembre un point de regroupement à une dizaine de kilomètres à l'est de Diabaly, ainsi qu'un site à 65 km au nord de Kidal. Le 17 décembre, un pick-up camouflé a été détruit à 48 km à l'est d'Anéfis.",
+   "sources": [
+    {
+     "nom": "AFREEQUE (d'après Bamada.net)",
+     "url": "https://afreeque.com/fr/news/l-armee-malienne-revendique-des-frappes-a-diabaly-kidal-et-anefis"
+    }
+   ],
+   "titre": "L'armée malienne annonce des frappes à l'est de Diabaly, au nord de Kidal et à l'est d'Anéfis les 16 et 17 décembre",
+   "id": "ml-20261216-diabaly-kidal-anefis-frappes"
+  },
+  {
+   "ajoute_le": "2026-12-19",
+   "auteur": "",
+   "axe": "Pont de Kassonya, autoroute Fidel-Castro (Conakry)",
+   "bilan": "",
+   "categorie": "routes",
+   "confiance": "officiel",
+   "date": "2026-12-16",
+   "etat": "travaux",
+   "gravite": 1,
+   "lat": 9.63,
+   "lieu": "Pont de Kassonya (Conakry)",
+   "lon": -13.6,
+   "nature": "mesure",
+   "pays": "Guinée",
+   "precision": "approx",
+   "region": "Conakry",
+   "resume": "Le ministère des Infrastructures et des Travaux publics a fermé la bretelle d'accès au pont de Kassonya le 16 décembre, de 8 h à 15 h, pour des travaux complémentaires avant la réception définitive de l'ouvrage. Les usagers étaient invités à contourner le pont par l'autoroute, via les carrefours Bentouraya et Kassonya.",
+   "sources": [
+    {
+     "nom": "Guinée Souverain",
+     "url": "https://www.guineesouverain.com/article/circulation-routiere-le-pont-de-kassonya-temporairement-ferme-ce-mercredi-16-decembre-2026/"
+    },
+    {
+     "nom": "Guinée7",
+     "url": "https://www.guinee7.com/2026/12/15/conakry-le-pont-de-kassonya-inaccessible-a-la-circulation-ce-mercredi/"
+    }
+   ],
+   "titre": "Conakry : l'accès au pont de Kassonya fermé le 16 décembre de 8 h à 15 h pour travaux",
+   "id": "gn-20261216-conakry-pont-kassonya"
   },
   {
    "ajoute_le": "2026-12-16",
@@ -83,6 +226,31 @@
    ],
    "titre": "L'armée malienne annonce des frappes au nord-est de Sandaré, à Tonka et près de Kidal le 15 décembre",
    "id": "ml-20261215-tonka-sandare-kidal-frappes"
+  },
+  {
+   "ajoute_le": "2026-12-19",
+   "auteur": "JNIM",
+   "bilan": "Plusieurs blessés selon des sources locales citées par RFI (pas de chiffre vérifié)",
+   "categorie": "terrorisme",
+   "confiance": "probable",
+   "date": "2026-12-15",
+   "gravite": 2,
+   "lat": 16.11,
+   "lieu": "Tonka",
+   "lon": -3.77,
+   "nature": "fait",
+   "pays": "Mali",
+   "precision": "exacte",
+   "region": "Tombouctou",
+   "resume": "Le 15 décembre, le JNIM a visé Tonka par des tirs d'obus et des drones kamikazes ; l'un d'eux est tombé sur un terrain de football, blessant plusieurs personnes selon des sources locales citées par RFI. Le même jour, une tête tranchée a été retrouvée à l'entrée de la ville.",
+   "sources": [
+    {
+     "nom": "RFI via allAfrica",
+     "url": "https://fr.allafrica.com/stories/202612180188.html"
+    }
+   ],
+   "titre": "Tonka sous blocus : tirs d'obus et drones kamikazes du JNIM sur la ville, plusieurs blessés",
+   "id": "ml-20261215-tonka-obus-drones"
   },
   {
    "ajoute_le": "2026-12-15",
@@ -965,7 +1133,7 @@
   {
    "ajoute_le": "2026-12-01",
    "auteur": "JNIM",
-   "bilan": "Au moins 19 civils tués en une semaine selon RFI (sources locales, non vérifié) : 11 attribués par des villageois à l'armée à Arabébé (8 bergers abattus le 30 novembre, 3 morts et 5 blessés par un drone dans la nuit du 30 novembre au 1er décembre) et 8 dans l'explosion d'un engin du JNIM le 3 décembre ; l'armée revendique au moins 6 « terroristes » tués le 1er décembre au sud d'Arabébé et d'autres lors de frappes les 28 et 30 novembre (non vérifié)",
+   "bilan": "Au moins 19 civils tués la première semaine selon RFI (sources locales, non vérifié) : 11 attribués par des villageois à l'armée à Arabébé et 8 dans l'explosion d'un engin du JNIM le 3 décembre ; depuis, des véhicules ont sauté sur des mines aux abords de la ville, tuant une dizaine de civils selon des estimations locales (non vérifié). L'armée revendique de nombreux « terroristes » tués lors de frappes autour de Tonka (non vérifié)",
    "categorie": "terrorisme",
    "confiance": "probable",
    "date": "2026-11-28",
@@ -977,7 +1145,7 @@
    "pays": "Mali",
    "precision": "exacte",
    "region": "Tombouctou",
-   "resume": "À l'expiration de son ultimatum (27 novembre au soir), le JNIM a commencé dès le 28 novembre à isoler Tonka : abords minés, pirogues refoulées, champs et récoltes incendiés, tirs sur le détachement de l'armée et d'Africa Corps, et marché du 29 novembre annulé. Selon des villageois cités par RFI, une patrouille de l'armée a tué huit bergers à Arabébé le 30 novembre, et un tir de drone a fait trois morts et cinq blessés la nuit suivante parmi ceux qui récupéraient les corps ; l'armée affirme de son côté avoir tué des « terroristes » dans ce secteur. Le 3 décembre, un engin explosif a tué huit passagers sur l'axe Tonka–Goundam, portant à au moins 19 le nombre de civils tués en une semaine autour de la ville selon RFI.",
+   "resume": "À l'expiration de son ultimatum (27 novembre au soir), le JNIM a commencé dès le 28 novembre à isoler Tonka : abords minés, pirogues refoulées, récoltes incendiées et tirs sur le détachement de l'armée et d'Africa Corps. La première semaine, au moins 19 civils ont été tués autour de la ville selon RFI, par l'armée selon des villageois à Arabébé et par un engin explosif du JNIM sur l'axe Tonka–Goundam. Près de trois semaines plus tard, le blocus se poursuit : marché presque désert, embuscade revendiquée par le JNIM dans la nuit du 9 au 10 décembre à l'ouest de la ville, tirs d'obus et drones sur Tonka le 15 décembre, tandis que l'armée multiplie les frappes et que son porte-parole a démenti le 17 décembre l'existence d'un blocus.",
    "sources": [
     {
      "nom": "RFI via Dakaractu",
@@ -988,12 +1156,12 @@
      "url": "https://www.pressafrik.com/Mali-a-Tonka-sous-blocus-jihadiste-au-moins-19-civils-tues-par-le-Jnim-et-par-l-armee_a315577.html"
     },
     {
-     "nom": "Studio Tamani",
-     "url": "https://www.studiotamani.org/210972-les-titres-du-1-decembre-2026"
+     "nom": "RFI via allAfrica (18/12)",
+     "url": "https://fr.allafrica.com/stories/202612180188.html"
     },
     {
-     "nom": "PlanèteAfrique",
-     "url": "https://planeteafrique.com/Actualites/Index.asp?affiche=News_display.asp&ID=18932"
+     "nom": "Studio Tamani",
+     "url": "https://www.studiotamani.org/210972-les-titres-du-1-decembre-2026"
     }
    ],
    "titre": "Tombouctou : le JNIM met en œuvre le blocus de Tonka, accès minés et marché du dimanche annulé",
