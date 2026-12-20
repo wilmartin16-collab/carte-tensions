@@ -1,5 +1,5 @@
 {
- "derniere_maj": "2026-12-19T07:29:52+01:00",
+ "derniere_maj": "2026-12-20T07:31:09+01:00",
  "evenements": [
   {
    "ajoute_le": "2026-12-19",
@@ -280,6 +280,33 @@
    ],
    "titre": "L'armée malienne annonce cinq combattants tués près de Nampala et des frappes dans le secteur de Tonka",
    "id": "ml-20261214-nampala-tonka-frappes"
+  },
+  {
+   "ajoute_le": "2026-12-20",
+   "auteur": "",
+   "axe": "Bac de Macina – Inter-fleuve (fleuve Niger)",
+   "bilan": "",
+   "categorie": "routes",
+   "confiance": "probable",
+   "date": "2026-12-14",
+   "etat": "ouverte",
+   "gravite": 1,
+   "lat": 13.96,
+   "lieu": "Macina (traversée du fleuve Niger)",
+   "lon": -5.36,
+   "nature": "mesure",
+   "pays": "Mali",
+   "precision": "approx",
+   "region": "Ségou",
+   "resume": "Immobilisé depuis février 2024, le bac qui relie Macina à la zone de l'Inter-fleuve a été doté d'un nouveau moteur. Le préfet a constaté les travaux au bord du fleuve le 14 décembre, suivis d'un essai de navigation ; Studio Tamani annonce la reprise du service le 18 décembre, sans date officielle de remise en exploitation.",
+   "sources": [
+    {
+     "nom": "Studio Tamani",
+     "url": "https://www.studiotamani.org/211695-a-macina-le-bac-fluvial-reprend-du-service"
+    }
+   ],
+   "titre": "Macina : le bac fluvial vers l'Inter-fleuve remis en service après près de trois ans d'arrêt",
+   "id": "ml-20261214-macina-bac-reprise"
   },
   {
    "ajoute_le": "2026-12-16",
