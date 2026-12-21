@@ -1,6 +1,74 @@
 {
- "derniere_maj": "2026-12-20T07:31:09+01:00",
+ "derniere_maj": "2026-12-21T07:31:02+01:00",
  "evenements": [
+  {
+   "ajoute_le": "2026-12-21",
+   "auteur": "",
+   "axe": "Réseau routier de la région de Koulikoro (circulation nocturne)",
+   "bilan": "",
+   "categorie": "routes",
+   "confiance": "officiel",
+   "date": "2026-12-20",
+   "etat": "perturbee",
+   "gravite": 1,
+   "lat": 12.86,
+   "lieu": "Région de Koulikoro",
+   "lon": -7.56,
+   "nature": "mesure",
+   "pays": "Mali",
+   "precision": "approx",
+   "region": "Koulikoro",
+   "resume": "Le gouverneur de la région de Koulikoro a reconduit pour un mois, du 21 décembre 2026 au 19 janvier 2027, le couvre-feu nocturne en vigueur depuis le 25 avril 2026 sur toute la région. La circulation des camions-bennes y reste interdite, comme depuis la mi-mai.",
+   "sources": [
+    {
+     "nom": "Bamada.net",
+     "url": "https://bamada.net/securite-a-koulikoro-le-couvre-feu-et-linterdiction-des-camions-bennes-maintenus-jusquau-19-janvier-2027"
+    },
+    {
+     "nom": "Madar",
+     "url": "https://fr.madar.mr/actualites/sahel/mali-koulikoro-governor-extends-midnight-curfew-dump-truck-ban-until-19-january-20261220"
+    }
+   ],
+   "titre": "Koulikoro : couvre-feu de minuit à 5 h et interdiction des camions-bennes prolongés jusqu'au 19 janvier 2027",
+   "id": "ml-20261220-koulikoro-couvre-feu"
+  },
+  {
+   "ajoute_le": "2026-12-21",
+   "auteur": "Armée malienne et Africa Corps (présumé, selon des sources locales)",
+   "bilan": "10 civils tués selon des proches et des élus locaux (AFP, La Croix, RFI), dont au moins 4 enfants (7 selon un parent, dont un nourrisson) ; aucun bilan officiel",
+   "categorie": "terrorisme",
+   "confiance": "confirme",
+   "date": "2026-12-19",
+   "gravite": 3,
+   "lat": 19,
+   "lieu": "Hassi Bady Ould Sidelemine",
+   "lon": -5.6,
+   "nature": "fait",
+   "pays": "Mali",
+   "precision": "approx",
+   "region": "Taoudénit",
+   "resume": "Le 19 décembre, une frappe de drone a touché un véhicule près du hameau de Hassi Bady Ould Sidelemine, dans la région de Taoudénit, non loin de la frontière mauritanienne. Des proches et des élus locaux l'attribuent à l'armée malienne, appuyée par l'Africa Corps russe ; une source de l'état-major reconnaît avoir « traité des cibles » ce jour-là et une autre source militaire évoque une enquête, sans confirmer de victimes civiles.",
+   "sources": [
+    {
+     "nom": "The New Arab (AFP)",
+     "url": "https://www.newarab.com/news/mali-military-strike-kills-10-civilians-relatives-officials"
+    },
+    {
+     "nom": "Madar",
+     "url": "https://fr.madar.mr/actualites/sahel/mali-drone-strike-taoudeni-near-mauritanian-border-ten-civilians-killed-children-20261220"
+    },
+    {
+     "nom": "Afrik.com",
+     "url": "https://www.afrik.com/mali-dix-civils-tues-par-un-drone-a-taoudenit-la-serie-meurtriere-continue-pres-de-la-mauritanie"
+    },
+    {
+     "nom": "Sahel Intelligence",
+     "url": "https://sahel-intelligence.com/45922-mali-dix-civils-dont-des-enfants-tues-dans-une-frappe-de-drone-pres-de-la-frontiere-mauritanienne.html"
+    }
+   ],
+   "titre": "Taoudénit : dix civils d'une même famille, dont des enfants, tués par une frappe de drone attribuée à l'armée",
+   "id": "ml-20261219-taoudenit-drone-civils"
+  },
   {
    "ajoute_le": "2026-12-19",
    "auteur": "JNIM (revendication non vérifiée)",
@@ -422,6 +490,31 @@
    ],
    "titre": "L'armée malienne annonce des frappes près de Léré, de Kolondiéba et de Zouéra les 12 et 13 décembre",
    "id": "ml-20261212-lere-kolondieba-zouera-frappes"
+  },
+  {
+   "ajoute_le": "2026-12-21",
+   "auteur": "FLA (revendication non vérifiée)",
+   "bilan": "Aucun bilan communiqué",
+   "categorie": "terrorisme",
+   "confiance": "a_confirmer",
+   "date": "2026-12-12",
+   "gravite": 1,
+   "lat": 16.414,
+   "lieu": "Goundam",
+   "lon": -3.67,
+   "nature": "fait",
+   "pays": "Mali",
+   "precision": "exacte",
+   "region": "Tombouctou",
+   "resume": "Le Front de libération de l'Azawad affirme avoir visé au drone, le soir du 12 décembre, une caserne de Goundam abritant des soldats maliens et des membres de l'Africa Corps. Ni Bamako ni Moscou n'ont réagi, et la revendication n'a pas pu être vérifiée de façon indépendante.",
+   "sources": [
+    {
+     "nom": "Military Africa",
+     "url": "https://www.military.africa/2026/12/fla-drone-strike-goundam-barracks-mali-africa-corps/"
+    }
+   ],
+   "titre": "Le FLA revendique une attaque de drones contre la caserne de l'armée et de l'Africa Corps à Goundam",
+   "id": "ml-20261212-goundam-drones-fla"
   },
   {
    "ajoute_le": "2026-12-16",
