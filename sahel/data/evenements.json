@@ -1,6 +1,93 @@
 {
- "derniere_maj": "2026-12-22T07:29:51+01:00",
+ "derniere_maj": "2026-12-23T07:31:39+01:00",
  "evenements": [
+  {
+   "ajoute_le": "2026-12-23",
+   "auteur": "Hommes armés non identifiés",
+   "bilan": "2 blessés (radio communautaire locale)",
+   "categorie": "terrorisme",
+   "confiance": "a_confirmer",
+   "date": "2026-12-21",
+   "gravite": 1,
+   "lat": 15.66,
+   "lieu": "Environs d'Ansongo",
+   "lon": 0.5,
+   "nature": "fait",
+   "pays": "Mali",
+   "precision": "approx",
+   "region": "Gao",
+   "resume": "Des hommes armés non identifiés ont attaqué des véhicules de commerçants près d'Ansongo le 21 décembre, dépouillant des passagers. Un chauffeur et son apprenti, blessés par balles, ont été évacués vers l'hôpital régional de Gao. Le fait repose sur une seule radio communautaire.",
+   "sources": [
+    {
+     "nom": "The Rio Times",
+     "url": "https://www.riotimesonline.com/gunmen-attack-traders-near-gao-mali-2026/"
+    }
+   ],
+   "titre": "Gao : des hommes armés tirent sur des véhicules de commerçants près d'Ansongo, deux blessés",
+   "id": "ml-20261221-ansongo-commercants"
+  },
+  {
+   "ajoute_le": "2026-12-23",
+   "auteur": "Forces armées maliennes",
+   "bilan": "Aucun bilan chiffré communiqué par l'armée (évaluation en cours selon l'état-major)",
+   "categorie": "terrorisme",
+   "confiance": "officiel",
+   "date": "2026-12-20",
+   "gravite": 1,
+   "lat": 20.2,
+   "lieu": "Tessalit, nord-ouest de San et est de Gourma-Rharous",
+   "lon": 1.01,
+   "nature": "fait",
+   "pays": "Mali",
+   "precision": "approx",
+   "region": "Kidal / Ségou / Tombouctou",
+   "resume": "Selon l'état-major, deux pick-up camouflés ont été détruits près de Tessalit le 20 décembre au soir, une base présentée comme abritant des responsables a été visée à 35 km au nord-ouest de San, puis une base logistique avec un stock de carburant à 25 km à l'est de Gourma-Rharous le 21 décembre. Ces frappes s'inscrivent dans l'opération Dougoukoloko.",
+   "sources": [
+    {
+     "nom": "Bamada.net",
+     "url": "https://bamada.net/operation-dougoukoloko-les-fama-menent-des-frappes-ciblees-a-tessalit-san-et-gourma-rharous"
+    },
+    {
+     "nom": "Sahara Medias",
+     "url": "https://fr.saharamedias.net/les-fama-annoncent-la-destruction-de-cibles-et-de-bases-des-groupes-armes-dans-plusieurs-regions-du-pays/"
+    }
+   ],
+   "titre": "L'armée malienne annonce des frappes à Tessalit, au nord-ouest de San et à l'est de Gourma-Rharous",
+   "id": "ml-20261220-tessalit-san-rharous-frappes"
+  },
+  {
+   "ajoute_le": "2026-12-23",
+   "auteur": "Groupe lié à l'État islamique au Sahel (selon Alger)",
+   "bilan": "6 otages libérés (ministère algérien de la Défense)",
+   "categorie": "terrorisme",
+   "confiance": "officiel",
+   "date": "2026-12-20",
+   "gravite": 2,
+   "lat": 20,
+   "lieu": "Nord du Mali (zone frontalière algérienne)",
+   "lon": 1.5,
+   "nature": "fait",
+   "pays": "Mali",
+   "precision": "approx",
+   "region": "Kidal",
+   "resume": "Le ministère algérien de la Défense annonce avoir récupéré le 20 décembre, à l'issue d'une opération de renseignement, six Chinois enlevés au Mali par un groupe armé lié à l'État islamique. Ils ont été transférés via Bordj Badji Mokhtar avant d'être remis à l'ambassade de Chine ; ni le lieu ni la date de leur enlèvement n'ont été précisés.",
+   "sources": [
+    {
+     "nom": "TSA Algérie",
+     "url": "https://www.tsa-algerie.com/lalgerie-recupere-six-chinois-enleves-au-mali/"
+    },
+    {
+     "nom": "La Nouvelle Tribune",
+     "url": "https://lanouvelletribune.info/2026/12/mali-apres-la-liberation-de-18-otages-chinois-par-les-fama-six-autres-recuperes-par-lalgerie/"
+    },
+    {
+     "nom": "allAfrica (revue de presse RFI)",
+     "url": "https://fr.allafrica.com/stories/202612220164.html"
+    }
+   ],
+   "titre": "Six ressortissants chinois détenus depuis plus d'un an par un groupe de l'État islamique récupérés par l'Algérie",
+   "id": "ml-20261220-otages-chinois-algerie"
+  },
   {
    "ajoute_le": "2026-12-22",
    "auteur": "Forces armées maliennes (opération Dougoukoloko)",
@@ -408,6 +495,31 @@
    ],
    "titre": "Macina : le bac fluvial vers l'Inter-fleuve remis en service après près de trois ans d'arrêt",
    "id": "ml-20261214-macina-bac-reprise"
+  },
+  {
+   "ajoute_le": "2026-12-23",
+   "auteur": "Groupe jihadiste (présumé)",
+   "bilan": "Non confirmé : une dizaine de VDP tués selon un habitant, jusqu'à 40 morts selon un autre (témoignages recueillis par RFI)",
+   "categorie": "terrorisme",
+   "confiance": "probable",
+   "date": "2026-12-14",
+   "gravite": 3,
+   "lat": 13.32,
+   "lieu": "Tougouri",
+   "lon": -0.52,
+   "nature": "fait",
+   "pays": "Burkina Faso",
+   "precision": "exacte",
+   "region": "Centre-Nord (Namentenga)",
+   "resume": "Des assaillants ont encerclé Tougouri, à une cinquantaine de kilomètres de Kaya, de 15 h à 18 h environ le 14 décembre, et auraient emporté des armes. Des habitants inquiets ont manifesté le lendemain. Aucun communiqué officiel n'a été publié.",
+   "sources": [
+    {
+     "nom": "RFI via allAfrica",
+     "url": "https://fr.allafrica.com/stories/202612160303.html"
+    }
+   ],
+   "titre": "Centre-Nord : la ville de Tougouri attaquée pendant plusieurs heures, des VDP tués",
+   "id": "bf-20261214-tougouri-attaque"
   },
   {
    "ajoute_le": "2026-12-16",
