@@ -1,12 +1,37 @@
 {
- "derniere_maj": "2026-12-23T07:31:39+01:00",
+ "derniere_maj": "2026-12-24T07:30:33+01:00",
  "evenements": [
+  {
+   "ajoute_le": "2026-12-24",
+   "auteur": "Hommes armés non identifiés",
+   "bilan": "1 enseignant enlevé (Studio Tamani)",
+   "categorie": "terrorisme",
+   "confiance": "a_confirmer",
+   "date": "2026-12-22",
+   "gravite": 1,
+   "lat": 17.1,
+   "lieu": "Agamhor (commune d'Almoustarat)",
+   "lon": 0.1,
+   "nature": "fait",
+   "pays": "Mali",
+   "precision": "approx",
+   "region": "Gao",
+   "resume": "Le 22 décembre, des hommes armés non identifiés ont enlevé à Agamhor le directeur de l'école de Tin-Fanda, dans le cercle de Bourem. Les motifs et les circonstances restent inconnus ; l'enlèvement inquiète le monde éducatif local.",
+   "sources": [
+    {
+     "nom": "Studio Tamani",
+     "url": "https://www.studiotamani.org/211895-bourem-un-directeur-decole-enleve-par-des-hommes-armes"
+    }
+   ],
+   "titre": "Bourem : un directeur d'école enlevé par des hommes armés à Agamhor, dans la zone d'Almoustarat",
+   "id": "ml-20261222-agamhor-enlevement"
+  },
   {
    "ajoute_le": "2026-12-23",
    "auteur": "Hommes armés non identifiés",
-   "bilan": "2 blessés (radio communautaire locale)",
+   "bilan": "2 blessés graves, évacués à l'hôpital régional de Gao (Studio Tamani) ; pas de mort signalé",
    "categorie": "terrorisme",
-   "confiance": "a_confirmer",
+   "confiance": "probable",
    "date": "2026-12-21",
    "gravite": 1,
    "lat": 15.66,
@@ -16,8 +41,12 @@
    "pays": "Mali",
    "precision": "approx",
    "region": "Gao",
-   "resume": "Des hommes armés non identifiés ont attaqué des véhicules de commerçants près d'Ansongo le 21 décembre, dépouillant des passagers. Un chauffeur et son apprenti, blessés par balles, ont été évacués vers l'hôpital régional de Gao. Le fait repose sur une seule radio communautaire.",
+   "resume": "Des hommes armés non identifiés ont attaqué le 21 décembre plusieurs véhicules transportant des forains et commerçants dans le cercle d'Ansongo, dépouillant les passagers d'un des véhicules. Un chauffeur et son apprenti, grièvement blessés par balles, ont été évacués vers l'hôpital régional de Gao.",
    "sources": [
+    {
+     "nom": "Studio Tamani",
+     "url": "https://www.studiotamani.org/211825-attaque-contre-des-forains-a-gao"
+    },
     {
      "nom": "The Rio Times",
      "url": "https://www.riotimesonline.com/gunmen-attack-traders-near-gao-mali-2026/"
@@ -70,7 +99,7 @@
    "pays": "Mali",
    "precision": "approx",
    "region": "Kidal",
-   "resume": "Le ministère algérien de la Défense annonce avoir récupéré le 20 décembre, à l'issue d'une opération de renseignement, six Chinois enlevés au Mali par un groupe armé lié à l'État islamique. Ils ont été transférés via Bordj Badji Mokhtar avant d'être remis à l'ambassade de Chine ; ni le lieu ni la date de leur enlèvement n'ont été précisés.",
+   "resume": "Le ministère algérien de la Défense annonce avoir récupéré le 20 décembre, à l'issue d'une opération de renseignement, six Chinois détenus au Mali depuis plus d'un an par un groupe armé lié à l'État islamique au Sahel. Acheminés de Bordj Badji Mokhtar vers la base de Boufarik selon l'AFP, ils ont été officiellement remis à l'ambassade de Chine le 23 décembre au ministère des Affaires étrangères à Alger, qui a réaffirmé son refus de toute rançon.",
    "sources": [
     {
      "nom": "TSA Algérie",
@@ -83,6 +112,10 @@
     {
      "nom": "allAfrica (revue de presse RFI)",
      "url": "https://fr.allafrica.com/stories/202612220164.html"
+    },
+    {
+     "nom": "Madar (23/12)",
+     "url": "https://fr.madar.mr/actualites/maghreb/algeria-hands-over-six-chinese-hostages-held-mali-islamic-state-sahel-embassy-ransom-20261223"
     }
    ],
    "titre": "Six ressortissants chinois détenus depuis plus d'un an par un groupe de l'État islamique récupérés par l'Algérie",
