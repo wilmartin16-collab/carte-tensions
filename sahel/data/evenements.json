@@ -1,6 +1,39 @@
 {
- "derniere_maj": "2026-12-24T07:30:33+01:00",
+ "derniere_maj": "2026-12-25T07:24:30+01:00",
  "evenements": [
+  {
+   "ajoute_le": "2026-12-25",
+   "auteur": "Forces armées maliennes",
+   "bilan": "Plusieurs combattants « neutralisés », dont des chefs, selon l'armée (aucun chiffre, aucune vérification indépendante)",
+   "categorie": "terrorisme",
+   "confiance": "officiel",
+   "date": "2026-12-22",
+   "gravite": 2,
+   "lat": 19.55,
+   "lieu": "Sud de Tinzaouatène et sud-est de Konna",
+   "lon": 2.95,
+   "nature": "fait",
+   "pays": "Mali",
+   "precision": "approx",
+   "region": "Kidal / Mopti",
+   "resume": "Selon l'état-major des FAMa (opération Dougoukoloko), une frappe dans la nuit du 21 au 22 décembre a visé une colonne armée à 45 km au sud de Tinzaouatène, détruisant au moins trois véhicules dont deux équipés d'armes antiaériennes. Le 23 décembre au matin, une autre frappe a visé des hommes armés à moto à 10 km au sud-est de Konna, suivie d'un ratissage au sol.",
+   "sources": [
+    {
+     "nom": "Madar",
+     "url": "https://fr.madar.mr/actualites/sahel/mali-army-strikes-tinzaouatene-konna-dougoukoloko-20261224"
+    },
+    {
+     "nom": "The Rio Times",
+     "url": "https://www.riotimesonline.com/mali-army-reports-strikes-tinzaouatene-konna-dougoukoloko"
+    },
+    {
+     "nom": "Bamada.net",
+     "url": "https://bamada.net/operation-dougoukoloko-les-fama-frappent-des-groupes-terroristes-a-tinzaouatene-et-konna"
+    }
+   ],
+   "titre": "L'armée malienne annonce des frappes au sud de Tinzaouatène et près de Konna, trois véhicules armés détruits",
+   "id": "ml-20261222-tinzaouatene-konna-frappes"
+  },
   {
    "ajoute_le": "2026-12-24",
    "auteur": "Hommes armés non identifiés",
@@ -54,6 +87,43 @@
    ],
    "titre": "Gao : des hommes armés tirent sur des véhicules de commerçants près d'Ansongo, deux blessés",
    "id": "ml-20261221-ansongo-commercants"
+  },
+  {
+   "ajoute_le": "2026-12-25",
+   "auteur": "Non identifié (accusations contradictoires visant l'armée/VDP ou des jihadistes)",
+   "bilan": "Au moins 30 civils tués selon des sources locales citées par l'AFP ; certains survivants évoquent plus de 50 morts ; aucun bilan officiel",
+   "categorie": "terrorisme",
+   "confiance": "probable",
+   "date": "2026-12-21",
+   "gravite": 3,
+   "lat": 11.92,
+   "lieu": "Madéni (Fada N'Gourma)",
+   "lon": 0.5,
+   "nature": "fait",
+   "pays": "Burkina Faso",
+   "precision": "approx",
+   "region": "Est (Goulmou)",
+   "resume": "Le matin du 21 décembre, des hommes armés à moto et en tenue militaire ont fait irruption dans le village de Madéni, à environ 23 km au sud-est de Fada N'Gourma, et ont tiré sur des groupes de femmes et d'enfants selon un rescapé. Les survivants se contredisent sur les auteurs : certains accusent l'armée et les VDP, d'autres des jihadistes déguisés en soldats. Aucune réaction officielle n'avait été publiée au 24 décembre.",
+   "sources": [
+    {
+     "nom": "AFP via Arab News",
+     "url": "https://www.arabnews.pk/world/armed-men-kill-at-least-30-civilians-in-eastern-burkina-faso-local-sources-3010994"
+    },
+    {
+     "nom": "Madar",
+     "url": "https://fr.madar.mr/actualites/sahel/burkina-faso-at-least-30-civilians-killed-armed-men-madeni-fada-ngourma-east-20261224"
+    },
+    {
+     "nom": "Afreeque",
+     "url": "https://afreeque.com/fr/news/un-assaut-arme-tue-au-moins-30-civils-dans-l-est-du-burkina-faso"
+    },
+    {
+     "nom": "Dhaka Tribune (AFP)",
+     "url": "https://www.dhakatribune.com/world/africa/428495/armed-men-kill-at-least-30-civilians-in-eastern"
+    }
+   ],
+   "titre": "Est : au moins 30 civils, dont des femmes et des enfants, tués par des hommes armés à Madéni, près de Fada N'Gourma",
+   "id": "bf-20261221-madeni-civils"
   },
   {
    "ajoute_le": "2026-12-23",
