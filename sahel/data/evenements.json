@@ -1,5 +1,5 @@
 {
- "derniere_maj": "2026-12-25T07:24:30+01:00",
+ "derniere_maj": "2026-12-26T07:35:04+01:00",
  "evenements": [
   {
    "ajoute_le": "2026-12-25",
@@ -60,6 +60,55 @@
    "id": "ml-20261222-agamhor-enlevement"
   },
   {
+   "ajoute_le": "2026-12-26",
+   "auteur": "",
+   "axe": "Autoroute de l'Avenir Dakar–AIBD",
+   "bilan": "",
+   "categorie": "routes",
+   "confiance": "officiel",
+   "date": "2026-12-21",
+   "etat": "travaux",
+   "gravite": 1,
+   "lat": 14.716,
+   "lieu": "Échangeurs de Rufisque Est, Keur Ndiaye Lo et Bargny",
+   "lon": -17.24,
+   "nature": "mesure",
+   "pays": "Sénégal",
+   "precision": "approx",
+   "region": "Dakar",
+   "resume": "Les bretelles de Rufisque Est, Keur Ndiaye Lo et Bargny de l'autoroute Dakar–AIBD ont été fermées dans les deux sens les nuits du 21 au 22 et du 22 au 23 décembre, de 23 h à 5 h 30, pour des travaux sur la ligne électrique 225 kV Sendou–Kounoune. Des déviations par les sorties de Diamniadio et de Sédima étaient prévues.",
+   "sources": [
+    {
+     "nom": "Senego (avis de l'Autoroute de l'Avenir)",
+     "url": "https://senego.com/autoroute-de-lavenir-des-bretelles-de-rufisque-est-fermees-pour-travaux-electriques_2037242.html"
+    }
+   ],
+   "titre": "Autoroute de l'Avenir : bretelles de Rufisque Est, Keur Ndiaye Lo et Bargny fermées deux nuits pour travaux",
+   "trace": [
+    {
+     "lat": 14.72,
+     "lon": -17.4
+    },
+    {
+     "lat": 14.72,
+     "lon": -17.27
+    },
+    {
+     "lat": 14.73,
+     "lon": -17.2
+    },
+    {
+     "lat": 14.7,
+     "lon": -17.1
+    },
+    {
+     "lat": 14.67,
+     "lon": -17.07
+    }
+   ],
+   "id": "sn-20261221-autoroute-rufisque-travaux"
+  },
+  {
    "ajoute_le": "2026-12-23",
    "auteur": "Hommes armés non identifiés",
    "bilan": "2 blessés graves, évacués à l'hôpital régional de Gao (Studio Tamani) ; pas de mort signalé",
@@ -91,35 +140,35 @@
   {
    "ajoute_le": "2026-12-25",
    "auteur": "Non identifié (accusations contradictoires visant l'armée/VDP ou des jihadistes)",
-   "bilan": "Au moins 30 civils tués selon des sources locales citées par l'AFP ; certains survivants évoquent plus de 50 morts ; aucun bilan officiel",
+   "bilan": "Au moins 30 civils tués selon des sources locales citées par l'AFP (Africanews, BFMTV) ; des survivants évoquent plus de 50 morts, chiffre proche de celui avancé par RFI selon Afreeque ; aucun bilan officiel",
    "categorie": "terrorisme",
-   "confiance": "probable",
+   "confiance": "confirme",
    "date": "2026-12-21",
    "gravite": 3,
    "lat": 11.92,
-   "lieu": "Madéni (Fada N'Gourma)",
+   "lieu": "Madéni et Bayégo (Fada N'Gourma)",
    "lon": 0.5,
    "nature": "fait",
    "pays": "Burkina Faso",
    "precision": "approx",
    "region": "Est (Goulmou)",
-   "resume": "Le matin du 21 décembre, des hommes armés à moto et en tenue militaire ont fait irruption dans le village de Madéni, à environ 23 km au sud-est de Fada N'Gourma, et ont tiré sur des groupes de femmes et d'enfants selon un rescapé. Les survivants se contredisent sur les auteurs : certains accusent l'armée et les VDP, d'autres des jihadistes déguisés en soldats. Aucune réaction officielle n'avait été publiée au 24 décembre.",
+   "resume": "Le matin du 21 décembre, des hommes armés à moto et en tenue militaire ont attaqué le village de Madéni, à environ 23 km au sud-est de Fada N'Gourma, ainsi que, selon plusieurs médias, la localité voisine de Bayégo, tirant notamment sur des femmes et des enfants. Les rescapés se contredisent sur les auteurs : certains mettent en cause l'armée et les VDP, d'autres des jihadistes déguisés en soldats. Aucune réaction officielle sur cette attaque n'avait été publiée au 25 décembre ; les autorités rejettent de façon générale les accusations d'exactions.",
    "sources": [
     {
      "nom": "AFP via Arab News",
      "url": "https://www.arabnews.pk/world/armed-men-kill-at-least-30-civilians-in-eastern-burkina-faso-local-sources-3010994"
     },
     {
-     "nom": "Madar",
-     "url": "https://fr.madar.mr/actualites/sahel/burkina-faso-at-least-30-civilians-killed-armed-men-madeni-fada-ngourma-east-20261224"
+     "nom": "Africanews (AFP)",
+     "url": "https://www.africanews.com/2026/12/24/at-least-30-civilians-killed-by-armed-men-in-eastern-burkina-faso-local-sources-say/"
     },
     {
      "nom": "Afreeque",
-     "url": "https://afreeque.com/fr/news/un-assaut-arme-tue-au-moins-30-civils-dans-l-est-du-burkina-faso"
+     "url": "https://afreeque.com/fr/news/au-moins-30-civils-tues-par-des-hommes-armes-a-madeni-dans-l-est-du-burkina"
     },
     {
-     "nom": "Dhaka Tribune (AFP)",
-     "url": "https://www.dhakatribune.com/world/africa/428495/armed-men-kill-at-least-30-civilians-in-eastern"
+     "nom": "Madar",
+     "url": "https://fr.madar.mr/actualites/sahel/burkina-faso-at-least-30-civilians-killed-armed-men-madeni-fada-ngourma-east-20261224"
     }
    ],
    "titre": "Est : au moins 30 civils, dont des femmes et des enfants, tués par des hommes armés à Madéni, près de Fada N'Gourma",
