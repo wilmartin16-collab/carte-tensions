@@ -1,6 +1,139 @@
 {
- "derniere_maj": "2026-12-27T07:30:32+01:00",
+ "derniere_maj": "2026-12-28T07:25:09+01:00",
  "evenements": [
+  {
+   "ajoute_le": "2026-12-28",
+   "auteur": "JNIM (revendication non vérifiée)",
+   "bilan": "Non communiqué",
+   "categorie": "terrorisme",
+   "confiance": "a_confirmer",
+   "date": "2026-12-27",
+   "gravite": 2,
+   "lat": 12.46,
+   "lieu": "Région de Dédougou",
+   "lon": -3.46,
+   "nature": "fait",
+   "pays": "Burkina Faso",
+   "precision": "approx",
+   "region": "Boucle du Mouhoun",
+   "resume": "Le JNIM revendique quatre attaques menées simultanément le 27 décembre contre l'armée et ses supplétifs dans la région de Dédougou, sans préciser les localités. Les autorités n'ont rien communiqué.",
+   "sources": [
+    {
+     "nom": "Liveuamap Sahel (relais de la revendication)",
+     "url": "https://sahel.liveuamap.com/en/2026/27-december-15-burkina-faso-jnim-claims-four-simultaneous"
+    }
+   ],
+   "titre": "Boucle du Mouhoun : le JNIM revendique quatre attaques simultanées contre les forces gouvernementales",
+   "id": "bf-20261227-dedougou-attaques"
+  },
+  {
+   "ajoute_le": "2026-12-28",
+   "auteur": "JNIM (revendication non vérifiée)",
+   "bilan": "Non communiqué",
+   "categorie": "terrorisme",
+   "confiance": "a_confirmer",
+   "date": "2026-12-26",
+   "gravite": 2,
+   "lat": 11.3,
+   "lieu": "Bagmoussa",
+   "lon": 0.3,
+   "nature": "fait",
+   "pays": "Burkina Faso",
+   "precision": "approx",
+   "region": "Centre-Est (Koulpélogo)",
+   "resume": "Le JNIM affirme avoir pris le contrôle d'une position de l'armée burkinabè à Bagmoussa le 26 décembre ; la localité avait déjà subi une attaque meurtrière contre sa base en avril 2026. Aucune confirmation indépendante.",
+   "sources": [
+    {
+     "nom": "Liveuamap Sahel (relais de la revendication)",
+     "url": "https://sahel.liveuamap.com/en/2026/26-december-20-burkina-faso-jnim-claims-control-of-burkinab"
+    }
+   ],
+   "titre": "Koulpélogo : le JNIM revendique le contrôle d'une position militaire à Bagmoussa",
+   "id": "bf-20261226-bagmoussa-poste"
+  },
+  {
+   "ajoute_le": "2026-12-28",
+   "auteur": "Forces armées maliennes (FAMa)",
+   "bilan": "Aucun bilan chiffré communiqué par l'armée ; matériel logistique et véhicules détruits selon l'état-major",
+   "categorie": "terrorisme",
+   "confiance": "officiel",
+   "date": "2026-12-25",
+   "gravite": 1,
+   "lat": 11.6,
+   "lieu": "Nord-est de Sikasso, est de Nioro du Sahel, In Tebezas (Kidal)",
+   "lon": -5.3,
+   "nature": "fait",
+   "pays": "Mali",
+   "precision": "approx",
+   "region": "Sikasso / Kayes (Nioro) / Kidal",
+   "resume": "Dans un communiqué du 27 décembre (opération Dougoukoloko), l'état-major malien dit avoir frappé le 25 décembre un site de combattants à 65 km au nord-est de Sikasso et un autre à 30 km à l'est de Nioro du Sahel, puis détruit le 26 un pick-up bâché à In Tebezas, à 126 km au nord-est de Kidal. Ces affirmations ne peuvent pas être vérifiées de façon indépendante.",
+   "sources": [
+    {
+     "nom": "Madar",
+     "url": "https://fr.madar.mr/actualites/sahel/mali-army-strikes-bases-sikasso-nioro-du-sahel-near-mauritania-border-kidal-pickup-dougoukoloko-20261227"
+    },
+    {
+     "nom": "AFREEQUE",
+     "url": "https://afreeque.com/fr/news/le-mali-annonce-avoir-detruit-des-bases-de-groupes-armes-pres-de-kidal"
+    },
+    {
+     "nom": "ACONEWS",
+     "url": "https://aconews.net/mali-les-vaillants-combattants-frappent-plusieurs-bases-terroristes-pres-de-sikasso-nioro-du-sahel-et-kidal/"
+    }
+   ],
+   "titre": "L'armée malienne annonce des frappes sur deux bases près de Sikasso et de Nioro du Sahel, et un pick-up détruit près de Kidal",
+   "id": "ml-20261225-sikasso-nioro-kidal-frappes"
+  },
+  {
+   "ajoute_le": "2026-12-28",
+   "auteur": "JNIM (revendication non vérifiée)",
+   "bilan": "Non communiqué",
+   "categorie": "terrorisme",
+   "confiance": "a_confirmer",
+   "date": "2026-12-24",
+   "gravite": 1,
+   "lat": 17.05,
+   "lieu": "Nord de Bourem",
+   "lon": -0.4,
+   "nature": "fait",
+   "pays": "Mali",
+   "precision": "approx",
+   "region": "Gao",
+   "resume": "Le JNIM affirme avoir visé le matin du 24 décembre, avec un engin explosif improvisé, un véhicule de l'Africa Corps russe au nord de Bourem. Aucune confirmation officielle ni bilan n'a été publié.",
+   "sources": [
+    {
+     "nom": "Liveuamap Sahel (relais de la revendication)",
+     "url": "https://sahel.liveuamap.com/en/2026/24-december-08-mali-jnim-claims-responsibility-for-an-ied"
+    }
+   ],
+   "titre": "Gao : le JNIM revendique un engin explosif contre un véhicule de l'armée russe au nord de Bourem",
+   "id": "ml-20261224-bourem-engin-africa-corps"
+  },
+  {
+   "ajoute_le": "2026-12-28",
+   "auteur": "JNIM (revendication non vérifiée)",
+   "bilan": "Non communiqué",
+   "categorie": "terrorisme",
+   "confiance": "a_confirmer",
+   "date": "2026-12-24",
+   "gravite": 2,
+   "lat": 13.83,
+   "lieu": "Barga",
+   "lon": -2.2,
+   "nature": "fait",
+   "pays": "Burkina Faso",
+   "precision": "approx",
+   "region": "Nord (Yatenga)",
+   "resume": "Le JNIM revendique la prise d'un poste militaire burkinabè dans le village de Barga le 24 décembre et présente cette attaque comme la douzième prise de poste de la journée. Ni l'armée ni la presse établie n'ont confirmé ces faits à ce stade.",
+   "sources": [
+    {
+     "nom": "Liveuamap Sahel (relais de la revendication)",
+     "url": "https://sahel.liveuamap.com/en/2026/24-december-18-jnim-claims-to-have-seized-a-military-post"
+    }
+   ],
+   "titre": "Yatenga : le JNIM revendique la prise d'un poste de l'armée à Barga, dans une série d'assauts",
+   "id": "bf-20261224-barga-poste"
+  },
   {
    "ajoute_le": "2026-12-25",
    "auteur": "Forces armées maliennes",
