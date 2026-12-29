@@ -1,6 +1,51 @@
 {
- "derniere_maj": "2026-12-28T07:25:09+01:00",
+ "derniere_maj": "2026-12-29T07:25:44+01:00",
  "evenements": [
+  {
+   "ajoute_le": "2026-12-29",
+   "auteur": "Gouvernement burkinabè",
+   "axe": "Kongoussi–Djibo (Ouagadougou–Djibo)",
+   "bilan": "",
+   "categorie": "routes",
+   "confiance": "probable",
+   "date": "2026-12-27",
+   "etat": "travaux",
+   "gravite": 1,
+   "lat": 14.1,
+   "lieu": "Djibo",
+   "lon": -1.63,
+   "nature": "mesure",
+   "pays": "Burkina Faso",
+   "precision": "exacte",
+   "region": "Sahel (Soum)",
+   "resume": "En visite à Djibo le 27 décembre, le Premier ministre a confirmé l'approbation de travaux sur l'axe Kongoussi–Djibo et dit que des mesures étaient en cours pour les relancer, avec l'objectif de rétablir la circulation sur tout l'itinéraire depuis Ouagadougou. Il a aussi promis des renforts pour la garnison ; les habitants réclament le bitumage de la route d'accès à la ville.",
+   "sources": [
+    {
+     "nom": "leFaso.net",
+     "url": "https://lefaso.net/Burkina-Faso-A-Djibo-le-Premier-ministre-Jean-Emmanuel-Ouedraogo-evoque-le"
+    },
+    {
+     "nom": "AFREEQUE",
+     "url": "https://afreeque.com/fr/news/le-premier-ministre-burkinabe-annonce-des-travaux-pour-desenclaver-djibo"
+    }
+   ],
+   "titre": "Djibo : le Premier ministre annonce la reprise des travaux sur l'axe Kongoussi–Djibo",
+   "trace": [
+    {
+     "lat": 13.33,
+     "lon": -1.53
+    },
+    {
+     "lat": 13.68,
+     "lon": -1.55
+    },
+    {
+     "lat": 14.1,
+     "lon": -1.63
+    }
+   ],
+   "id": "bf-20261227-djibo-axe-kongoussi-travaux"
+  },
   {
    "ajoute_le": "2026-12-28",
    "auteur": "JNIM (revendication non vérifiée)",
@@ -25,6 +70,31 @@
    ],
    "titre": "Boucle du Mouhoun : le JNIM revendique quatre attaques simultanées contre les forces gouvernementales",
    "id": "bf-20261227-dedougou-attaques"
+  },
+  {
+   "ajoute_le": "2026-12-29",
+   "auteur": "Ravisseurs non identifiés (non revendiqué)",
+   "bilan": "2 otages libérés (proches cités par Studio Tamani)",
+   "categorie": "terrorisme",
+   "confiance": "probable",
+   "date": "2026-12-26",
+   "gravite": 1,
+   "lat": 14.1,
+   "lieu": "Dioumara (Kaarta) ; enlèvement à Kabaya (Tigana, cercle d'Oussoubidiagna)",
+   "lon": -10.5,
+   "nature": "fait",
+   "pays": "Mali",
+   "precision": "approx",
+   "region": "Kayes",
+   "resume": "Enlevés le 29 novembre à Kabaya, dans l'arrondissement de Tigana, un homme âgé et son fils ont été relâchés le 26 décembre à Dioumara, dans le Kaarta, puis ont regagné Kayes le lendemain, selon leurs proches. Les ravisseurs ne sont pas identifiés ; les habitants de Kabaya, soumis aux pressions de groupes armés, avaient quitté le village environ deux semaines plus tôt.",
+   "sources": [
+    {
+     "nom": "Studio Tamani",
+     "url": "https://www.studiotamani.org/212043-a-oussoubidiagna-pres-de-bafoulabe-deux-otages-recouvrent-la-liberte"
+    }
+   ],
+   "titre": "Kayes : un vieil homme et son fils, enlevés fin novembre à Kabaya (Oussoubidiagna), libérés à Dioumara",
+   "id": "ml-20261226-oussoubidiagna-otages-liberes"
   },
   {
    "ajoute_le": "2026-12-28",
