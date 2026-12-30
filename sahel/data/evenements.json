@@ -1,6 +1,35 @@
 {
- "derniere_maj": "2026-12-29T07:25:44+01:00",
+ "derniere_maj": "2026-12-30T07:24:58+01:00",
  "evenements": [
+  {
+   "ajoute_le": "2026-12-30",
+   "auteur": "Forces armées maliennes (FAMa)",
+   "bilan": "Selon l'armée : « plusieurs » combattants neutralisés, quatre motos et un pick-up détruits à l'est de Kayes (bilan provisoire) ; aucun chiffre pour Boulkessi et Talhandak",
+   "categorie": "terrorisme",
+   "confiance": "officiel",
+   "date": "2026-12-27",
+   "gravite": 1,
+   "lat": 14.55,
+   "lieu": "Sud-ouest de Boulkessi, est de Kayes, nord de Talhandak",
+   "lon": -1.5,
+   "nature": "fait",
+   "pays": "Mali",
+   "precision": "approx",
+   "region": "Mopti (Douentza) / Kayes / Kidal",
+   "resume": "Dans un communiqué du 29 décembre (opération Dougoukoloko), l'état-major malien dit avoir frappé le 27 décembre une base éclatée à une dizaine de kilomètres au sud-ouest de Boulkessi, où se trouvaient selon lui des responsables, des véhicules armés et des drones kamikazes. Le 28, une mission de reconnaissance a visé un groupe armé à l'est de Kayes et un point de regroupement a été frappé à 1,5 km au nord de Talhandak. Ces affirmations ne sont pas vérifiables de façon indépendante.",
+   "sources": [
+    {
+     "nom": "Bamada.net",
+     "url": "https://bamada.net/fama-offensive-trois-fronts-boulkessi-kayes-talhandak"
+    },
+    {
+     "nom": "lefaso.net",
+     "url": "https://lefaso.net/Mali-Les-FAMA-operent-des-frappes-ciblees-contre-des-positions-terroristes-a"
+    }
+   ],
+   "titre": "L'armée malienne annonce des frappes près de Boulkessi, à l'est de Kayes et au nord de Talhandak les 27 et 28 décembre",
+   "id": "ml-20261227-boulkessi-kayes-talhandak-frappes"
+  },
   {
    "ajoute_le": "2026-12-29",
    "auteur": "Gouvernement burkinabè",
@@ -203,6 +232,31 @@
    ],
    "titre": "Yatenga : le JNIM revendique la prise d'un poste de l'armée à Barga, dans une série d'assauts",
    "id": "bf-20261224-barga-poste"
+  },
+  {
+   "ajoute_le": "2026-12-30",
+   "auteur": "",
+   "bilan": "17 armes de guerre, plus de 7 200 munitions saisies, 3 interpellations (KOACI)",
+   "categorie": "terrorisme",
+   "confiance": "probable",
+   "date": "2026-12-22",
+   "gravite": 1,
+   "lat": 13.75,
+   "lieu": "Zone de Sabon Machi (département de Dakoro)",
+   "lon": 7.05,
+   "nature": "mesure",
+   "pays": "Niger",
+   "precision": "approx",
+   "region": "Maradi",
+   "resume": "Entre le 20 et le 22 décembre, une opération de la direction départementale de la police de Dakoro a permis de découvrir 17 armes de guerre et plus de 7 200 munitions dans la zone de Sabon Machi, à environ 75 km de Dakoro, et d'interpeller trois personnes. Aucun lien avec un groupe armé précis n'a été rendu public.",
+   "sources": [
+    {
+     "nom": "KOACI",
+     "url": "https://www.koaci.com/index.php/article/2026/12/28/niger/politique/niger-17-armes-de-guerre-et-plus-de-7-200-munitions-decouvertes-a-dakoro_204195.html"
+    }
+   ],
+   "titre": "Maradi : la police de Dakoro découvre 17 armes de guerre et plus de 7 200 munitions près de Sabon Machi",
+   "id": "ne-20261222-dakoro-armes"
   },
   {
    "ajoute_le": "2026-12-25",
