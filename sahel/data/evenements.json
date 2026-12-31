@@ -1,6 +1,64 @@
 {
- "derniere_maj": "2026-12-30T07:24:58+01:00",
+ "derniere_maj": "2026-12-31T07:25:34+01:00",
  "evenements": [
+  {
+   "ajoute_le": "2026-12-31",
+   "auteur": "Forces armées maliennes (opération Dougoukoloko)",
+   "bilan": "Aucun bilan humain communiqué par l'armée (évaluation en cours selon elle) ; motos et drones signalés sur le site visé près de Nampala (non vérifié)",
+   "categorie": "terrorisme",
+   "confiance": "officiel",
+   "date": "2026-12-29",
+   "gravite": 1,
+   "lat": 15.15,
+   "lieu": "Sud-est de Nampala (25 et 30 km) et nord-est de Kidal",
+   "lon": -5.4,
+   "nature": "fait",
+   "pays": "Mali",
+   "precision": "approx",
+   "region": "Ségou / Kidal",
+   "resume": "Selon l'état-major malien (opération Dougoukoloko), une frappe a visé le 29 décembre un refuge à environ 25 km au sud-est de Nampala, présenté comme lié à une récente attaque de drones contre la ville, puis un pick-up dissimulé à une trentaine de kilomètres de là le 30. Dans la nuit du 29 au 30, une colonne transportant selon l'armée plusieurs responsables de groupes armés a été frappée au nord-est de Kidal.",
+   "sources": [
+    {
+     "nom": "Bamada.net",
+     "url": "https://bamada.net/operation-dougoukoloko-fama-frappes-nampala-kidal"
+    },
+    {
+     "nom": "Afreeque",
+     "url": "https://afreeque.com/fr/news/l-armee-malienne-frappe-une-colonne-de-chefs-armes-pres-de-kidal"
+    }
+   ],
+   "titre": "L'armée malienne annonce des frappes au sud-est de Nampala et contre une colonne au nord-est de Kidal (29-30 décembre)",
+   "id": "ml-20261229-nampala-kidal-frappes"
+  },
+  {
+   "ajoute_le": "2026-12-31",
+   "auteur": "Forces armées maliennes / Africa Corps (selon le JNIM)",
+   "bilan": "5 civils tués et des blessés selon le JNIM (revendication non vérifiée) ; l'armée ne donne aucun bilan",
+   "categorie": "terrorisme",
+   "confiance": "a_confirmer",
+   "date": "2026-12-28",
+   "gravite": 2,
+   "lat": 19.8,
+   "lieu": "Talhandak (marché)",
+   "lon": 2.75,
+   "nature": "fait",
+   "pays": "Mali",
+   "precision": "approx",
+   "region": "Kidal",
+   "resume": "Le JNIM affirme qu'un avion a tiré plusieurs projectiles le 28 décembre sur le marché de Talhandak, tuant cinq civils, en blessant d'autres et détruisant des dizaines de commerces. L'armée malienne a de son côté annoncé une frappe contre un point de regroupement de groupes armés à 1,5 km au nord de la localité, sans qu'il soit établi qu'il s'agisse du même événement. Aucune des deux versions n'a pu être vérifiée.",
+   "sources": [
+    {
+     "nom": "Madar (Sahara Médias)",
+     "url": "https://fr.madar.mr/actualites/sahel/mali-jnim-claims-five-civilians-killed-air-strike-talhandak-market-kidal-army-gathering-point-statement-20261230"
+    },
+    {
+     "nom": "Liveuamap Sahel",
+     "url": "https://sahel.liveuamap.com/en/2026/30-december-15-kidal-five-civilians-killed-businesses-destroyed"
+    }
+   ],
+   "titre": "Kidal : le JNIM accuse l'aviation d'avoir tué cinq civils en frappant le marché de Talhandak",
+   "id": "ml-20261228-talhandak-marche-frappe"
+  },
   {
    "ajoute_le": "2026-12-30",
    "auteur": "Forces armées maliennes (FAMa)",
