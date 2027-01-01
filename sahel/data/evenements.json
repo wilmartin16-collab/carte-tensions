@@ -1,5 +1,5 @@
 {
- "derniere_maj": "2026-12-31T07:25:34+01:00",
+ "derniere_maj": "2027-01-01T07:30:20+01:00",
  "evenements": [
   {
    "ajoute_le": "2026-12-31",
@@ -31,11 +31,38 @@
    "id": "ml-20261229-nampala-kidal-frappes"
   },
   {
+   "ajoute_le": "2027-01-01",
+   "auteur": "",
+   "axe": "Réseau routier de la région de Koutiala (circulation nocturne)",
+   "bilan": "",
+   "categorie": "routes",
+   "confiance": "officiel",
+   "date": "2026-12-29",
+   "etat": "perturbee",
+   "gravite": 1,
+   "lat": 12.39,
+   "lieu": "Région de Koutiala",
+   "lon": -5.46,
+   "nature": "mesure",
+   "pays": "Mali",
+   "precision": "approx",
+   "region": "Koutiala",
+   "resume": "Le gouverneur de la région de Koutiala a prolongé d'un mois, du 29 décembre 2026 au 29 janvier 2027, le couvre-feu quotidien de minuit à 5 h 30, renouvelable si nécessaire. La mesure s'inscrit dans le dispositif sécuritaire mis en place après les attaques simultanées d'avril 2026 et limite la circulation nocturne sur les axes de la région.",
+   "sources": [
+    {
+     "nom": "Bamada.net",
+     "url": "https://bamada.net/koutiala-le-couvre-feu-prolonge-dun-mois-jusquau-29-janvier-2027"
+    }
+   ],
+   "titre": "Koutiala : le couvre-feu nocturne (minuit–5 h 30) reconduit jusqu'au 29 janvier 2027",
+   "id": "ml-20261229-koutiala-couvre-feu"
+  },
+  {
    "ajoute_le": "2026-12-31",
    "auteur": "Forces armées maliennes / Africa Corps (selon le JNIM)",
-   "bilan": "5 civils tués et des blessés selon le JNIM (revendication non vérifiée) ; l'armée ne donne aucun bilan",
+   "bilan": "Au moins 1 civil tué (un commerçant) et plusieurs blessés selon l'ONG locale CD-DPA ; 4 à 5 civils tués selon des habitants et le JNIM (non vérifié) ; l'armée ne donne aucun bilan",
    "categorie": "terrorisme",
-   "confiance": "a_confirmer",
+   "confiance": "probable",
    "date": "2026-12-28",
    "gravite": 2,
    "lat": 19.8,
@@ -45,11 +72,15 @@
    "pays": "Mali",
    "precision": "approx",
    "region": "Kidal",
-   "resume": "Le JNIM affirme qu'un avion a tiré plusieurs projectiles le 28 décembre sur le marché de Talhandak, tuant cinq civils, en blessant d'autres et détruisant des dizaines de commerces. L'armée malienne a de son côté annoncé une frappe contre un point de regroupement de groupes armés à 1,5 km au nord de la localité, sans qu'il soit établi qu'il s'agisse du même événement. Aucune des deux versions n'a pu être vérifiée.",
+   "resume": "Une frappe aérienne a touché le 28 décembre le marché de Talhandak, détruisant des dizaines de boutiques. L'ONG locale CD-DPA fait état d'au moins un civil tué et de plusieurs blessés, des habitants et le JNIM avançant quatre à cinq morts. L'armée malienne dit avoir visé un regroupement de combattants à 1,5 km au nord de la localité, avec l'appui de l'Africa Corps ; aucune version n'a pu être vérifiée de façon indépendante.",
    "sources": [
     {
      "nom": "Madar (Sahara Médias)",
      "url": "https://fr.madar.mr/actualites/sahel/mali-jnim-claims-five-civilians-killed-air-strike-talhandak-market-kidal-army-gathering-point-statement-20261230"
+    },
+    {
+     "nom": "Afreeque",
+     "url": "https://afreeque.com/fr/news/l-armee-malienne-tue-un-civil-dans-une-frappe-aerienne-a-talhandak"
     },
     {
      "nom": "Liveuamap Sahel",
@@ -605,7 +636,7 @@
    "pays": "Mali",
    "precision": "approx",
    "region": "Koulikoro",
-   "resume": "Le gouverneur de la région de Koulikoro a reconduit pour un mois, du 21 décembre 2026 au 19 janvier 2027, le couvre-feu nocturne en vigueur depuis le 25 avril 2026 sur toute la région. La circulation des camions-bennes y reste interdite, comme depuis la mi-mai.",
+   "resume": "Le gouverneur de la région de Koulikoro a reconduit pour un mois, du 21 décembre 2026 au 19 janvier 2027, le couvre-feu nocturne en vigueur depuis le 25 avril 2026 sur toute la région. La circulation des camions-bennes y reste interdite, comme depuis la mi-mai. Le 29 décembre, une nouvelle décision a repoussé à 6 h 30 la levée du couvre-feu dans la commune urbaine de Kati (minuit–6 h 30), toujours jusqu'au 19 janvier.",
    "sources": [
     {
      "nom": "Bamada.net",
@@ -614,6 +645,10 @@
     {
      "nom": "Madar",
      "url": "https://fr.madar.mr/actualites/sahel/mali-koulikoro-governor-extends-midnight-curfew-dump-truck-ban-until-19-january-20261220"
+    },
+    {
+     "nom": "Bamada.net (Kati)",
+     "url": "https://bamada.net/couvre-feu-kati-nouveaux-horaires-janvier-2027"
     }
    ],
    "titre": "Koulikoro : couvre-feu de minuit à 5 h et interdiction des camions-bennes prolongés jusqu'au 19 janvier 2027",
