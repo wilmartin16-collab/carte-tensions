@@ -1,6 +1,60 @@
 {
- "derniere_maj": "2027-01-01T07:30:20+01:00",
+ "derniere_maj": "2027-01-02T07:35:31+01:00",
  "evenements": [
+  {
+   "ajoute_le": "2027-01-02",
+   "auteur": "Forces armées nigériennes (CICO)",
+   "bilan": "Plus de 50 hommes armés tués selon l'armée : une vingtaine vers Banibangou–Ineker, 23 à Gorou Béri, 8 à Bondoro Golo Béri, 2 à Malgorou, 1 à Namaro (CICO, non vérifié)",
+   "categorie": "terrorisme",
+   "confiance": "officiel",
+   "date": "2026-12-31",
+   "gravite": 2,
+   "lat": 15.04,
+   "lieu": "Banibangou, Gorou Béri, Malgorou, Namaro et autres zones",
+   "lon": 2.7,
+   "nature": "fait",
+   "pays": "Niger",
+   "precision": "approx",
+   "region": "Tillabéri / Dosso",
+   "resume": "Le bulletin du Centre intégré de coordination des opérations (CICO), relayé le 1er janvier par l'ANP, décrit une situation « globalement calme » et revendique plus de 50 assaillants tués, notamment lors de l'opération Almahaou entre Banibangou et Ineker et de l'opération Damissa à Gorou Béri (Dosso). Aucune perte militaire n'est mentionnée et ces chiffres ne sont pas vérifiables de source indépendante.",
+   "sources": [
+    {
+     "nom": "MADAR (d'après l'ANP)",
+     "url": "https://fr.madar.mr/actualites/sahel/niger-army-bulletin-second-half-december-2026-more-than-50-armed-men-killed-banibangou-dosso-gorou-beri-20270102"
+    }
+   ],
+   "titre": "Niger : l'armée revendique plus de 50 hommes armés tués pendant la deuxième quinzaine de décembre",
+   "id": "ne-20261231-cico-bilan-quinzaine"
+  },
+  {
+   "ajoute_le": "2027-01-02",
+   "auteur": "Forces armées maliennes (opération Dougoukoloko)",
+   "bilan": "« Plusieurs » combattants neutralisés et un véhicule détruit selon l'armée ; aucun chiffre, non vérifié",
+   "categorie": "terrorisme",
+   "confiance": "officiel",
+   "date": "2026-12-30",
+   "gravite": 1,
+   "lat": 17.8,
+   "lieu": "Secteur d'In Tebezas et 31 km au nord-est de Diabaly",
+   "lon": 0.5,
+   "nature": "fait",
+   "pays": "Mali",
+   "precision": "approx",
+   "region": "Gao / Ségou",
+   "resume": "D'après l'état-major malien (opération Dougoukoloko), deux frappes ont visé le 30 décembre au soir le secteur d'In Tebezas : l'une contre un groupe caché sous la végétation, l'autre contre un véhicule bâché détruit à 13 km au nord-est de la localité. Le 31 décembre, une position repérée à 31 km au nord-est de Diabaly a été frappée ; l'armée dit que l'évaluation des effets se poursuit.",
+   "sources": [
+    {
+     "nom": "Bamada.net",
+     "url": "https://bamada.net/securisation-du-territoire-les-fama-menent-de-nouvelles-frappes-a-in-tebezas-et-diabaly"
+    },
+    {
+     "nom": "Aconews",
+     "url": "https://aconews.net/mali-meme-a-quelques-heures-de-la-nouvelle-annee-les-fama-frappent-des-positions-terroristes/"
+    }
+   ],
+   "titre": "L'armée malienne annonce des frappes dans le secteur d'In Tebezas (30 décembre) et près de Diabaly (31 décembre)",
+   "id": "ml-20261230-intebezas-diabaly-frappes"
+  },
   {
    "ajoute_le": "2026-12-31",
    "auteur": "Forces armées maliennes (opération Dougoukoloko)",
@@ -29,6 +83,35 @@
    ],
    "titre": "L'armée malienne annonce des frappes au sud-est de Nampala et contre une colonne au nord-est de Kidal (29-30 décembre)",
    "id": "ml-20261229-nampala-kidal-frappes"
+  },
+  {
+   "ajoute_le": "2027-01-02",
+   "auteur": "Forces armées maliennes (selon RFI ; non commenté par l'armée)",
+   "bilan": "15 civils tués (RFI, sources locales) ; blessés non secourus selon un notable local ; aucun bilan officiel",
+   "categorie": "terrorisme",
+   "confiance": "probable",
+   "date": "2026-12-29",
+   "gravite": 3,
+   "lat": 15.92,
+   "lieu": "Région de Ménaka (zone sous influence de l'État islamique)",
+   "lon": 2.4,
+   "nature": "fait",
+   "pays": "Mali",
+   "precision": "approx",
+   "region": "Ménaka",
+   "resume": "Selon RFI, qui dit avoir recoupé l'information auprès de nombreuses sources locales dont une ONG de défense des droits humains, une frappe de drone de l'armée malienne a tué quinze civils le 29 décembre dans la région de Ménaka, zone largement contrôlée par l'État islamique au Sahel. L'état-major n'a pas réagi et son communiqué du 1er janvier ne mentionne pas cette frappe.",
+   "sources": [
+    {
+     "nom": "RFI (reprise Titrespresse)",
+     "url": "https://www.titrespresse.com/34867152603/mali-menaka-drone"
+    },
+    {
+     "nom": "MADAR",
+     "url": "https://fr.madar.mr/actualites/sahel/mali-army-drone-strike-menaka-region-15-civilians-killed-29-december-rfi-local-sources-cd-dpa-general-staff-silent-20270101"
+    }
+   ],
+   "titre": "Ménaka : une frappe de drone de l'armée malienne aurait tué 15 civils le 29 décembre, selon RFI",
+   "id": "ml-20261229-menaka-drone-civils"
   },
   {
    "ajoute_le": "2027-01-01",
